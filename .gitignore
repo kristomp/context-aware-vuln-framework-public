@@ -1,0 +1,5 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+docs/_private_p5_notes/

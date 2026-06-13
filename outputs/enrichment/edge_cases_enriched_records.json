@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "dataset": "edge_cases",
+    "sbom_path": "data\\sboms\\generated_spdx_edge_cases.json",
+    "grype_path": "data\\mappings\\grype_generated_spdx_edge_cases.json",
+    "kev_cache_path": "data\\enrichment\\KEV\\kev_raw.json",
+    "kev_metadata": {
+      "title": "CISA Catalog of Known Exploited Vulnerabilities",
+      "catalog_version": "2026.03.09",
+      "date_released": "2026-03-09T19:46:11.6972Z",
+      "count": 1539,
+      "actual_vulnerability_entries": 1539
+    },
+    "epss_thresholds": {
+      "low_upper": 0.1,
+      "high_lower": 0.5
+    },
+    "summary": {
+      "total_component_cve_records": 0,
+      "unique_cves": 0,
+      "unique_components": 0,
+      "missing_cvss": 0,
+      "missing_epss": 0,
+      "kev_true": 0,
+      "cvss_severity_counts": {},
+      "epss_level_counts": {},
+      "sample_records": []
+    }
+  },
+  "records": []
+}

@@ -1,0 +1,613 @@
+{
+  "stage": "decision",
+  "dataset": "evaluation_main",
+  "generated_at_utc": "2026-05-26T09:47:45.021886+00:00",
+  "summary": {
+    "previous_record_count": 276,
+    "current_record_count": 276,
+    "added": 0,
+    "removed": 0,
+    "changed": 66,
+    "unchanged": 210
+  },
+  "changes": {
+    "added_record_keys": [],
+    "removed_record_keys": [],
+    "changed_records": [
+      {
+        "record_key": "SPDXRef-Package-002::CVE-2021-44228",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-002::CVE-2021-44832",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-002::CVE-2021-45046",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-002::CVE-2021-45105",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-002::CVE-2025-68161",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-002::CVE-2026-34477",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-002::CVE-2026-34480",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-12384",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-12814",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-14379",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-14439",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-14540",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-14892",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-14893",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-16335",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-16942",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-16943",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-17267",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-17531",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2019-20330",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-10650",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-10672",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-10673",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-10968",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-10969",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-11111",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-11112",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-11113",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-11619",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-11620",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-14060",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-14061",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-14062",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-14195",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-24616",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-24750",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-25649",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-35490",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-35491",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-35728",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-36179",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-36180",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-36181",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-36182",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-36183",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-36184",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-36185",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-36186",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-36187",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-36188",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-36189",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-36518",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-8840",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-9546",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-9547",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-9548",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2021-20190",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2022-42003",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2022-42004",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 6
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-004::CVE-2022-1471",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 7
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-004::CVE-2022-25857",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 7
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-004::CVE-2022-38749",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 7
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-004::CVE-2022-38750",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 7
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-004::CVE-2022-38751",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 7
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-004::CVE-2022-38752",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 7
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-004::CVE-2022-41854",
+        "fields": {
+          "rationale_length": {
+            "before": 5,
+            "after": 7
+          }
+        }
+      }
+    ]
+  }
+}

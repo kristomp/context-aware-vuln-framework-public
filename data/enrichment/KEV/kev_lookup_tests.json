@@ -1,0 +1,75 @@
+{
+  "test_purpose": "Validate KEV membership lookup, identifier normalization, and CVE format handling",
+  "results": [
+    {
+      "input_cve": "CVE-2021-44228",
+      "normalized_cve": "CVE-2021-44228",
+      "valid_format": true,
+      "in_kev": true,
+      "lookup_status": "found"
+    },
+    {
+      "input_cve": "CVE-2017-0144",
+      "normalized_cve": "CVE-2017-0144",
+      "valid_format": true,
+      "in_kev": true,
+      "lookup_status": "found"
+    },
+    {
+      "input_cve": "CVE-2023-4863",
+      "normalized_cve": "CVE-2023-4863",
+      "valid_format": true,
+      "in_kev": true,
+      "lookup_status": "found"
+    },
+    {
+      "input_cve": "CVE-2019-16759",
+      "normalized_cve": "CVE-2019-16759",
+      "valid_format": true,
+      "in_kev": true,
+      "lookup_status": "found"
+    },
+    {
+      "input_cve": " cve-2021-44228 ",
+      "normalized_cve": "CVE-2021-44228",
+      "valid_format": true,
+      "in_kev": true,
+      "lookup_status": "found"
+    },
+    {
+      "input_cve": "CVE202144228",
+      "normalized_cve": "CVE202144228",
+      "valid_format": false,
+      "in_kev": false,
+      "lookup_status": "invalid_cve_format"
+    },
+    {
+      "input_cve": "NOT-A-CVE",
+      "normalized_cve": "NOT-A-CVE",
+      "valid_format": false,
+      "in_kev": false,
+      "lookup_status": "invalid_cve_format"
+    },
+    {
+      "input_cve": "CVE-2026-1603 ",
+      "normalized_cve": "CVE-2026-1603",
+      "valid_format": true,
+      "in_kev": true,
+      "lookup_status": "found"
+    },
+    {
+      "input_cve": "CVE-2027-16032",
+      "normalized_cve": "CVE-2027-16032",
+      "valid_format": true,
+      "in_kev": false,
+      "lookup_status": "not_found"
+    },
+    {
+      "input_cve": "CVE-2021-32715",
+      "normalized_cve": "CVE-2021-32715",
+      "valid_format": true,
+      "in_kev": false,
+      "lookup_status": "not_found"
+    }
+  ]
+}

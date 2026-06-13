@@ -1,0 +1,18 @@
+{
+  "stage": "context",
+  "dataset": "evaluation_main",
+  "generated_at_utc": "2026-05-22T10:04:55.012187+00:00",
+  "summary": {
+    "previous_record_count": 276,
+    "current_record_count": 276,
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "unchanged": 276
+  },
+  "changes": {
+    "added_record_keys": [],
+    "removed_record_keys": [],
+    "changed_records": []
+  }
+}

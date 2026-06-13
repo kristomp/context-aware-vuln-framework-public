@@ -1,0 +1,22 @@
+{
+  "cvss_only__vs__full_no_context": {
+    "left_mode": "cvss_only",
+    "right_mode": "full_no_context",
+    "record_count": 276,
+    "changed_decision_count": 181,
+    "changed_binary_count": 5,
+    "decision_transition_counts": {
+      "defer->scheduled": 5,
+      "immediate->out_of_cycle": 11,
+      "immediate->scheduled": 40,
+      "out_of_cycle->out_of_cycle": 7,
+      "out_of_cycle->scheduled": 124,
+      "scheduled->out_of_cycle": 1,
+      "scheduled->scheduled": 88
+    },
+    "binary_transition_counts": {
+      "negative->positive": 5,
+      "positive->positive": 271
+    }
+  }
+}

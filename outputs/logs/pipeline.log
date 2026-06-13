@@ -1,0 +1,754 @@
+2026-05-23 11:03:38,124 | INFO | __main__ | Pipeline initialized
+2026-05-23 11:03:38,124 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-05-23 11:03:38,125 | INFO | __main__ | Pipeline mode: full_no_context
+2026-05-23 11:03:38,125 | INFO | __main__ | Dataset: evaluation_main
+2026-05-23 11:03:38,128 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-23 11:03:38,129 | INFO | __main__ | SBOM ingestion completed
+2026-05-23 11:03:38,129 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_evaluation_main.json
+2026-05-23 11:03:38,129 | INFO | __main__ | Number of parsed components: 44
+2026-05-23 11:03:38,130 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: evaluation_main
+2026-05-23 11:03:38,131 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_evaluation_main.json
+2026-05-23 11:03:38,131 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-05-23 11:03:38,131 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-05-23 11:03:38,132 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-23 11:03:38,154 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-2cf5-4w76-r9qv
+2026-05-23 11:03:38,155 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-g9r4-xpmj-mj65
+2026-05-23 11:03:38,155 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-q2c6-c6pm-g3gh
+2026-05-23 11:03:38,155 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5c6j-r48x-rmvq
+2026-05-23 11:03:38,155 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-f52g-6jhx-586p
+2026-05-23 11:03:38,155 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5cpq-8wj7-hf2v
+2026-05-23 11:03:38,155 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-jm77-qphf-c4w8
+2026-05-23 11:03:38,156 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-v8gr-m533-ghj9
+2026-05-23 11:03:38,156 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-442j-39wm-28r2
+2026-05-23 11:03:38,156 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5rrq-pxf6-6jx5
+2026-05-23 11:03:38,156 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-gf8q-jrpm-jvxq
+2026-05-23 11:03:38,157 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-4fx9-vc88-q2xc
+2026-05-23 11:03:38,158 | INFO | src.enrichment.kev | Fetching KEV catalog from CISA
+2026-05-23 11:03:38,644 | INFO | __main__ | Enrichment completed
+2026-05-23 11:03:38,644 | INFO | __main__ | Total component-CVE records: 276
+2026-05-23 11:03:38,644 | INFO | __main__ | Unique CVEs: 276
+2026-05-23 11:03:38,645 | INFO | __main__ | Unique components: 38
+2026-05-23 11:03:38,667 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_no_context\evaluation_main_full_no_context_enriched_records.json
+2026-05-23 11:03:38,691 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_no_context\evaluation_main_full_no_context_enrichment_changes.json
+2026-05-23 11:03:38,691 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_no_context\evaluation_main_full_no_context_enrichment_changes_20260523T090338Z.json
+2026-05-23 11:03:38,691 | INFO | __main__ | Context stage bypassed for mode: full_no_context
+2026-05-23 11:03:38,692 | INFO | src.decision.pipeline | Running decision stage for dataset=evaluation_main mode=full_no_context
+2026-05-23 11:03:38,697 | INFO | __main__ | Decision stage completed
+2026-05-23 11:03:38,697 | INFO | __main__ | Decision records: 276
+2026-05-23 11:03:38,718 | INFO | __main__ | Wrote decision output: outputs\decisions\full_no_context\evaluation_main_full_no_context_decision_records.json
+2026-05-23 11:03:38,749 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_no_context\evaluation_main_full_no_context_decision_changes.json
+2026-05-23 11:03:38,749 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_no_context\evaluation_main_full_no_context_decision_changes_20260523T090338Z.json
+2026-05-23 11:03:38,749 | INFO | src.vex.pipeline | Running VEX stage for dataset=evaluation_main mode=full_no_context
+2026-05-23 11:03:38,751 | INFO | __main__ | VEX stage completed
+2026-05-23 11:03:38,751 | INFO | __main__ | VEX records: 276
+2026-05-23 11:03:38,788 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_no_context\evaluation_main_full_no_context_vex_records.json
+2026-05-23 11:03:38,788 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_no_context\historical\evaluation_main_full_no_context_vex_records_20260523T090338Z.json
+2026-05-23 11:03:38,805 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_no_context\evaluation_main_full_no_context_vex_changes.json
+2026-05-23 11:03:38,805 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_no_context\evaluation_main_full_no_context_vex_changes_20260523T090338Z.json
+2026-05-23 13:18:36,247 | INFO | __main__ | Pipeline initialized
+2026-05-23 13:18:36,248 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-05-23 13:18:36,248 | INFO | __main__ | Pipeline mode: full_context
+2026-05-23 13:18:36,248 | INFO | __main__ | Dataset: evaluation_main
+2026-05-23 13:18:36,276 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-23 13:18:36,278 | INFO | __main__ | SBOM ingestion completed
+2026-05-23 13:18:36,278 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_evaluation_main.json
+2026-05-23 13:18:36,278 | INFO | __main__ | Number of parsed components: 44
+2026-05-23 13:18:36,280 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: evaluation_main
+2026-05-23 13:18:36,280 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_evaluation_main.json
+2026-05-23 13:18:36,280 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-05-23 13:18:36,280 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-05-23 13:18:36,281 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-23 13:18:36,361 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-2cf5-4w76-r9qv
+2026-05-23 13:18:36,361 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-g9r4-xpmj-mj65
+2026-05-23 13:18:36,361 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-q2c6-c6pm-g3gh
+2026-05-23 13:18:36,361 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5c6j-r48x-rmvq
+2026-05-23 13:18:36,362 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-f52g-6jhx-586p
+2026-05-23 13:18:36,362 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5cpq-8wj7-hf2v
+2026-05-23 13:18:36,362 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-jm77-qphf-c4w8
+2026-05-23 13:18:36,362 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-v8gr-m533-ghj9
+2026-05-23 13:18:36,363 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-442j-39wm-28r2
+2026-05-23 13:18:36,363 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5rrq-pxf6-6jx5
+2026-05-23 13:18:36,363 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-gf8q-jrpm-jvxq
+2026-05-23 13:18:36,363 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-4fx9-vc88-q2xc
+2026-05-23 13:18:36,366 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-05-23 13:18:36,411 | INFO | __main__ | Enrichment completed
+2026-05-23 13:18:36,412 | INFO | __main__ | Total component-CVE records: 276
+2026-05-23 13:18:36,412 | INFO | __main__ | Unique CVEs: 276
+2026-05-23 13:18:36,412 | INFO | __main__ | Unique components: 38
+2026-05-23 13:18:36,453 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_context\evaluation_main_full_context_enriched_records.json
+2026-05-23 13:18:36,473 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes.json
+2026-05-23 13:18:36,473 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes_20260523T111836Z.json
+2026-05-23 13:18:36,474 | INFO | src.context.pipeline | Running context integration for dataset: evaluation_main
+2026-05-23 13:18:36,474 | INFO | src.context.pipeline | Context path: data\context\evaluation_main_context_v1.yaml
+2026-05-23 13:18:36,501 | INFO | __main__ | Context integration completed
+2026-05-23 13:18:36,502 | INFO | __main__ | Contextualized component-CVE records: 276
+2026-05-23 13:18:36,502 | INFO | __main__ | Context matches - component_id: 276, purl: 0, defaulted: 0
+2026-05-23 13:18:36,541 | INFO | __main__ | Wrote context output: outputs\context\full_context\evaluation_main_full_context_contextualized_records.json
+2026-05-23 13:18:36,566 | INFO | __main__ | Wrote context change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_context_changes.json
+2026-05-23 13:18:36,566 | INFO | __main__ | Wrote context change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_context_changes_20260523T111836Z.json
+2026-05-23 13:18:36,566 | INFO | src.decision.pipeline | Running decision stage for dataset=evaluation_main mode=full_context
+2026-05-23 13:18:36,572 | INFO | __main__ | Decision stage completed
+2026-05-23 13:18:36,572 | INFO | __main__ | Decision records: 276
+2026-05-23 13:18:36,592 | INFO | __main__ | Wrote decision output: outputs\decisions\full_context\evaluation_main_full_context_decision_records.json
+2026-05-23 13:18:36,611 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes.json
+2026-05-23 13:18:36,612 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes_20260523T111836Z.json
+2026-05-23 13:18:36,612 | INFO | src.vex.pipeline | Running VEX stage for dataset=evaluation_main mode=full_context
+2026-05-23 13:18:36,614 | INFO | __main__ | VEX stage completed
+2026-05-23 13:18:36,614 | INFO | __main__ | VEX records: 276
+2026-05-23 13:18:36,671 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_context\evaluation_main_full_context_vex_records.json
+2026-05-23 13:18:36,671 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_context\historical\evaluation_main_full_context_vex_records_20260523T111836Z.json
+2026-05-23 13:18:36,685 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes.json
+2026-05-23 13:18:36,686 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes_20260523T111836Z.json
+2026-05-26 11:46:31,045 | INFO | __main__ | Pipeline initialized
+2026-05-26 11:46:31,046 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-05-26 11:46:31,046 | INFO | __main__ | Pipeline mode: full_context
+2026-05-26 11:46:31,046 | INFO | __main__ | Dataset: evaluation_main
+2026-05-26 11:46:31,048 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 11:46:31,049 | INFO | __main__ | SBOM ingestion completed
+2026-05-26 11:46:31,049 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_evaluation_main.json
+2026-05-26 11:46:31,049 | INFO | __main__ | Number of parsed components: 44
+2026-05-26 11:46:31,050 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: evaluation_main
+2026-05-26 11:46:31,050 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 11:46:31,050 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-05-26 11:46:31,051 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-05-26 11:46:31,051 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 11:46:31,070 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-2cf5-4w76-r9qv
+2026-05-26 11:46:31,071 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-g9r4-xpmj-mj65
+2026-05-26 11:46:31,071 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-q2c6-c6pm-g3gh
+2026-05-26 11:46:31,071 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5c6j-r48x-rmvq
+2026-05-26 11:46:31,071 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-f52g-6jhx-586p
+2026-05-26 11:46:31,071 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5cpq-8wj7-hf2v
+2026-05-26 11:46:31,072 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-jm77-qphf-c4w8
+2026-05-26 11:46:31,072 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-v8gr-m533-ghj9
+2026-05-26 11:46:31,072 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-442j-39wm-28r2
+2026-05-26 11:46:31,072 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5rrq-pxf6-6jx5
+2026-05-26 11:46:31,073 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-gf8q-jrpm-jvxq
+2026-05-26 11:46:31,073 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-4fx9-vc88-q2xc
+2026-05-26 11:46:31,074 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-05-26 11:46:31,088 | INFO | __main__ | Enrichment completed
+2026-05-26 11:46:31,088 | INFO | __main__ | Total component-CVE records: 276
+2026-05-26 11:46:31,088 | INFO | __main__ | Unique CVEs: 276
+2026-05-26 11:46:31,089 | INFO | __main__ | Unique components: 38
+2026-05-26 11:46:31,111 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_context\evaluation_main_full_context_enriched_records.json
+2026-05-26 11:46:31,161 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes.json
+2026-05-26 11:46:31,161 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes_20260526T094631Z.json
+2026-05-26 11:46:31,163 | INFO | src.context.pipeline | Running context integration for dataset: evaluation_main
+2026-05-26 11:46:31,163 | INFO | src.context.pipeline | Context path: data\context\evaluation_main_context_v1.yaml
+2026-05-26 11:46:31,187 | INFO | __main__ | Context integration completed
+2026-05-26 11:46:31,187 | INFO | __main__ | Contextualized component-CVE records: 276
+2026-05-26 11:46:31,187 | INFO | __main__ | Context matches - component_id: 276, purl: 0, defaulted: 0
+2026-05-26 11:46:31,206 | INFO | __main__ | Wrote context output: outputs\context\full_context\evaluation_main_full_context_contextualized_records.json
+2026-05-26 11:46:31,222 | INFO | __main__ | Wrote context change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_context_changes.json
+2026-05-26 11:46:31,222 | INFO | __main__ | Wrote context change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_context_changes_20260526T094631Z.json
+2026-05-26 11:46:31,223 | INFO | src.decision.pipeline | Running decision stage for dataset=evaluation_main mode=full_context
+2026-05-26 11:46:31,227 | INFO | __main__ | Decision stage completed
+2026-05-26 11:46:31,228 | INFO | __main__ | Decision records: 276
+2026-05-26 11:46:31,249 | INFO | __main__ | Wrote decision output: outputs\decisions\full_context\evaluation_main_full_context_decision_records.json
+2026-05-26 11:46:31,266 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes.json
+2026-05-26 11:46:31,266 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes_20260526T094631Z.json
+2026-05-26 11:46:31,267 | INFO | src.vex.pipeline | Running VEX stage for dataset=evaluation_main mode=full_context
+2026-05-26 11:46:31,269 | INFO | __main__ | VEX stage completed
+2026-05-26 11:46:31,269 | INFO | __main__ | VEX records: 276
+2026-05-26 11:46:31,304 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_context\evaluation_main_full_context_vex_records.json
+2026-05-26 11:46:31,306 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_context\historical\evaluation_main_full_context_vex_records_20260526T094631Z.json
+2026-05-26 11:46:31,322 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes.json
+2026-05-26 11:46:31,322 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes_20260526T094631Z.json
+2026-05-26 11:47:44,839 | INFO | __main__ | Pipeline initialized
+2026-05-26 11:47:44,839 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-05-26 11:47:44,840 | INFO | __main__ | Pipeline mode: full_context
+2026-05-26 11:47:44,840 | INFO | __main__ | Dataset: evaluation_main
+2026-05-26 11:47:44,840 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 11:47:44,841 | INFO | __main__ | SBOM ingestion completed
+2026-05-26 11:47:44,841 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_evaluation_main.json
+2026-05-26 11:47:44,841 | INFO | __main__ | Number of parsed components: 44
+2026-05-26 11:47:44,842 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: evaluation_main
+2026-05-26 11:47:44,842 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 11:47:44,842 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-05-26 11:47:44,842 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-05-26 11:47:44,843 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 11:47:44,861 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-2cf5-4w76-r9qv
+2026-05-26 11:47:44,861 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-g9r4-xpmj-mj65
+2026-05-26 11:47:44,862 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-q2c6-c6pm-g3gh
+2026-05-26 11:47:44,862 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5c6j-r48x-rmvq
+2026-05-26 11:47:44,863 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-f52g-6jhx-586p
+2026-05-26 11:47:44,863 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5cpq-8wj7-hf2v
+2026-05-26 11:47:44,863 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-jm77-qphf-c4w8
+2026-05-26 11:47:44,863 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-v8gr-m533-ghj9
+2026-05-26 11:47:44,863 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-442j-39wm-28r2
+2026-05-26 11:47:44,863 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5rrq-pxf6-6jx5
+2026-05-26 11:47:44,864 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-gf8q-jrpm-jvxq
+2026-05-26 11:47:44,864 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-4fx9-vc88-q2xc
+2026-05-26 11:47:44,866 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-05-26 11:47:44,877 | INFO | __main__ | Enrichment completed
+2026-05-26 11:47:44,877 | INFO | __main__ | Total component-CVE records: 276
+2026-05-26 11:47:44,878 | INFO | __main__ | Unique CVEs: 276
+2026-05-26 11:47:44,878 | INFO | __main__ | Unique components: 38
+2026-05-26 11:47:44,897 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_context\evaluation_main_full_context_enriched_records.json
+2026-05-26 11:47:44,918 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes.json
+2026-05-26 11:47:44,918 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes_20260526T094744Z.json
+2026-05-26 11:47:44,918 | INFO | src.context.pipeline | Running context integration for dataset: evaluation_main
+2026-05-26 11:47:44,918 | INFO | src.context.pipeline | Context path: data\context\evaluation_main_context_error.yaml
+2026-05-26 11:47:44,933 | WARNING | src.context.loader | Skipping invalid context entry (not object): 'intentionally-invalid-entry'
+2026-05-26 11:47:44,934 | WARNING | src.context.loader | Skipping context entry without component_id and purl: {'criticality': 'high', 'exposure': 'high', 'controls': 'absent'}
+2026-05-26 11:47:44,936 | INFO | __main__ | Context integration completed
+2026-05-26 11:47:44,937 | INFO | __main__ | Contextualized component-CVE records: 276
+2026-05-26 11:47:44,937 | INFO | __main__ | Context matches - component_id: 276, purl: 0, defaulted: 0
+2026-05-26 11:47:44,954 | INFO | __main__ | Wrote context output: outputs\context\full_context\evaluation_main_full_context_contextualized_records.json
+2026-05-26 11:47:44,973 | INFO | __main__ | Wrote context change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_context_changes.json
+2026-05-26 11:47:44,973 | INFO | __main__ | Wrote context change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_context_changes_20260526T094744Z.json
+2026-05-26 11:47:44,974 | INFO | src.decision.pipeline | Running decision stage for dataset=evaluation_main mode=full_context
+2026-05-26 11:47:44,977 | INFO | __main__ | Decision stage completed
+2026-05-26 11:47:44,978 | INFO | __main__ | Decision records: 276
+2026-05-26 11:47:44,997 | INFO | __main__ | Wrote decision output: outputs\decisions\full_context\evaluation_main_full_context_decision_records.json
+2026-05-26 11:47:45,026 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes.json
+2026-05-26 11:47:45,026 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes_20260526T094745Z.json
+2026-05-26 11:47:45,028 | INFO | src.vex.pipeline | Running VEX stage for dataset=evaluation_main mode=full_context
+2026-05-26 11:47:45,030 | INFO | __main__ | VEX stage completed
+2026-05-26 11:47:45,031 | INFO | __main__ | VEX records: 276
+2026-05-26 11:47:45,088 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_context\evaluation_main_full_context_vex_records.json
+2026-05-26 11:47:45,088 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_context\historical\evaluation_main_full_context_vex_records_20260526T094745Z.json
+2026-05-26 11:47:45,141 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes.json
+2026-05-26 11:47:45,142 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes_20260526T094745Z.json
+2026-05-26 11:52:19,701 | INFO | __main__ | Pipeline initialized
+2026-05-26 11:52:19,701 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-05-26 11:52:19,701 | INFO | __main__ | Pipeline mode: full_context
+2026-05-26 11:52:19,701 | INFO | __main__ | Dataset: evaluation_main
+2026-05-26 11:52:19,703 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 11:52:19,703 | INFO | __main__ | SBOM ingestion completed
+2026-05-26 11:52:19,703 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_evaluation_main.json
+2026-05-26 11:52:19,704 | INFO | __main__ | Number of parsed components: 44
+2026-05-26 11:52:19,704 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: evaluation_main
+2026-05-26 11:52:19,704 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 11:52:19,704 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-05-26 11:52:19,706 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-05-26 11:52:19,706 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 11:52:19,730 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-2cf5-4w76-r9qv
+2026-05-26 11:52:19,731 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-g9r4-xpmj-mj65
+2026-05-26 11:52:19,731 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-q2c6-c6pm-g3gh
+2026-05-26 11:52:19,731 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5c6j-r48x-rmvq
+2026-05-26 11:52:19,732 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-f52g-6jhx-586p
+2026-05-26 11:52:19,732 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5cpq-8wj7-hf2v
+2026-05-26 11:52:19,732 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-jm77-qphf-c4w8
+2026-05-26 11:52:19,732 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-v8gr-m533-ghj9
+2026-05-26 11:52:19,732 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-442j-39wm-28r2
+2026-05-26 11:52:19,732 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5rrq-pxf6-6jx5
+2026-05-26 11:52:19,733 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-gf8q-jrpm-jvxq
+2026-05-26 11:52:19,733 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-4fx9-vc88-q2xc
+2026-05-26 11:52:19,734 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-05-26 11:52:19,747 | INFO | __main__ | Enrichment completed
+2026-05-26 11:52:19,747 | INFO | __main__ | Total component-CVE records: 276
+2026-05-26 11:52:19,748 | INFO | __main__ | Unique CVEs: 276
+2026-05-26 11:52:19,748 | INFO | __main__ | Unique components: 38
+2026-05-26 11:52:19,770 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_context\evaluation_main_full_context_enriched_records.json
+2026-05-26 11:52:19,795 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes.json
+2026-05-26 11:52:19,796 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes_20260526T095219Z.json
+2026-05-26 11:52:19,796 | INFO | src.context.pipeline | Running context integration for dataset: evaluation_main
+2026-05-26 11:52:19,796 | INFO | src.context.pipeline | Context path: data\context\evaluation_main_context_error.yaml
+2026-05-26 11:52:19,810 | WARNING | src.context.loader | Skipping invalid context entry (not object): 'intentionally-invalid-entry'
+2026-05-26 11:52:19,810 | WARNING | src.context.loader | Skipping context entry without component_id and purl: {'criticality': 'high', 'exposure': 'high', 'controls': 'absent'}
+2026-05-26 11:52:19,812 | INFO | __main__ | Context integration completed
+2026-05-26 11:52:19,812 | INFO | __main__ | Contextualized component-CVE records: 276
+2026-05-26 11:52:19,813 | INFO | __main__ | Context matches - component_id: 276, purl: 0, defaulted: 0
+2026-05-26 11:52:19,830 | INFO | __main__ | Wrote context output: outputs\context\full_context\evaluation_main_full_context_contextualized_records.json
+2026-05-26 11:52:19,851 | INFO | __main__ | Wrote context change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_context_changes.json
+2026-05-26 11:52:19,851 | INFO | __main__ | Wrote context change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_context_changes_20260526T095219Z.json
+2026-05-26 11:52:19,851 | INFO | src.decision.pipeline | Running decision stage for dataset=evaluation_main mode=full_context
+2026-05-26 11:52:19,856 | INFO | __main__ | Decision stage completed
+2026-05-26 11:52:19,857 | INFO | __main__ | Decision records: 276
+2026-05-26 11:52:19,882 | INFO | __main__ | Wrote decision output: outputs\decisions\full_context\evaluation_main_full_context_decision_records.json
+2026-05-26 11:52:19,912 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes.json
+2026-05-26 11:52:19,913 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes_20260526T095219Z.json
+2026-05-26 11:52:19,913 | INFO | src.vex.pipeline | Running VEX stage for dataset=evaluation_main mode=full_context
+2026-05-26 11:52:19,914 | INFO | __main__ | VEX stage completed
+2026-05-26 11:52:19,916 | INFO | __main__ | VEX records: 276
+2026-05-26 11:52:19,961 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_context\evaluation_main_full_context_vex_records.json
+2026-05-26 11:52:19,962 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_context\historical\evaluation_main_full_context_vex_records_20260526T095219Z.json
+2026-05-26 11:52:19,980 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes.json
+2026-05-26 11:52:19,980 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes_20260526T095219Z.json
+2026-05-26 13:32:51,154 | INFO | __main__ | Pipeline initialized
+2026-05-26 13:32:51,155 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-05-26 13:32:51,155 | INFO | __main__ | Pipeline mode: full_context
+2026-05-26 13:32:51,157 | INFO | __main__ | Dataset: evaluation_main
+2026-05-26 13:32:51,158 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 13:32:51,158 | INFO | __main__ | SBOM ingestion completed
+2026-05-26 13:32:51,159 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_evaluation_main.json
+2026-05-26 13:32:51,159 | INFO | __main__ | Number of parsed components: 44
+2026-05-26 13:32:51,160 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: evaluation_main
+2026-05-26 13:32:51,160 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 13:32:51,160 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-05-26 13:32:51,160 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-05-26 13:32:51,161 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 13:32:51,161 | INFO | src.enrichment.pipeline | Running Grype to produce mapping cache: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-05-26 13:34:33,922 | WARNING | src.enrichment.pipeline | Grype stderr: [0098]  WARN Unable to determine the OS distribution of some packages. This may result in missing vulnerabilities. You may specify a distro using: --distro <distro>:<version>
+2026-05-26 13:34:33,957 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-2cf5-4w76-r9qv
+2026-05-26 13:34:33,958 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-g9r4-xpmj-mj65
+2026-05-26 13:34:33,958 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-q2c6-c6pm-g3gh
+2026-05-26 13:34:33,958 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5c6j-r48x-rmvq
+2026-05-26 13:34:33,958 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-f52g-6jhx-586p
+2026-05-26 13:34:33,959 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5cpq-8wj7-hf2v
+2026-05-26 13:34:33,959 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-jm77-qphf-c4w8
+2026-05-26 13:34:33,959 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-v8gr-m533-ghj9
+2026-05-26 13:34:33,960 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-442j-39wm-28r2
+2026-05-26 13:34:33,960 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5rrq-pxf6-6jx5
+2026-05-26 13:34:33,962 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-gf8q-jrpm-jvxq
+2026-05-26 13:34:33,962 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-4fx9-vc88-q2xc
+2026-05-26 13:34:33,963 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-05-26 13:34:33,994 | INFO | __main__ | Enrichment completed
+2026-05-26 13:34:33,995 | INFO | __main__ | Total component-CVE records: 276
+2026-05-26 13:34:33,995 | INFO | __main__ | Unique CVEs: 276
+2026-05-26 13:34:33,995 | INFO | __main__ | Unique components: 38
+2026-05-26 13:34:34,061 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_context\evaluation_main_full_context_enriched_records.json
+2026-05-26 13:34:34,198 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes.json
+2026-05-26 13:34:34,198 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes_20260526T113434Z.json
+2026-05-26 13:34:34,199 | INFO | src.context.pipeline | Running context integration for dataset: evaluation_main
+2026-05-26 13:34:34,199 | INFO | src.context.pipeline | Context path: data\context\evaluation_main_context_error.yaml
+2026-05-26 13:34:34,223 | WARNING | src.context.loader | Skipping invalid context entry (not object): 'intentionally-invalid-entry'
+2026-05-26 13:34:34,223 | WARNING | src.context.loader | Skipping context entry without component_id and purl: {'criticality': 'high', 'exposure': 'high', 'controls': 'absent'}
+2026-05-26 13:34:34,228 | INFO | __main__ | Context integration completed
+2026-05-26 13:34:34,229 | INFO | __main__ | Contextualized component-CVE records: 276
+2026-05-26 13:34:34,229 | INFO | __main__ | Context matches - component_id: 276, purl: 0, defaulted: 0
+2026-05-26 13:34:34,286 | INFO | __main__ | Wrote context output: outputs\context\full_context\evaluation_main_full_context_contextualized_records.json
+2026-05-26 13:34:34,359 | INFO | __main__ | Wrote context change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_context_changes.json
+2026-05-26 13:34:34,360 | INFO | __main__ | Wrote context change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_context_changes_20260526T113434Z.json
+2026-05-26 13:34:34,361 | INFO | src.decision.pipeline | Running decision stage for dataset=evaluation_main mode=full_context
+2026-05-26 13:34:34,371 | INFO | __main__ | Decision stage completed
+2026-05-26 13:34:34,371 | INFO | __main__ | Decision records: 276
+2026-05-26 13:34:34,436 | INFO | __main__ | Wrote decision output: outputs\decisions\full_context\evaluation_main_full_context_decision_records.json
+2026-05-26 13:34:34,498 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes.json
+2026-05-26 13:34:34,499 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes_20260526T113434Z.json
+2026-05-26 13:34:34,500 | INFO | src.vex.pipeline | Running VEX stage for dataset=evaluation_main mode=full_context
+2026-05-26 13:34:34,506 | INFO | __main__ | VEX stage completed
+2026-05-26 13:34:34,507 | INFO | __main__ | VEX records: 276
+2026-05-26 13:34:34,656 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_context\evaluation_main_full_context_vex_records.json
+2026-05-26 13:34:34,657 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_context\historical\evaluation_main_full_context_vex_records_20260526T113434Z.json
+2026-05-26 13:34:34,702 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes.json
+2026-05-26 13:34:34,702 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes_20260526T113434Z.json
+2026-05-26 13:55:08,417 | INFO | __main__ | Pipeline initialized
+2026-05-26 13:55:08,418 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-05-26 13:55:08,419 | INFO | __main__ | Pipeline mode: full_context
+2026-05-26 13:55:08,419 | INFO | __main__ | Dataset: evaluation_main
+2026-05-26 13:55:08,422 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 13:55:08,422 | INFO | __main__ | SBOM ingestion completed
+2026-05-26 13:55:08,422 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_evaluation_main.json
+2026-05-26 13:55:08,422 | INFO | __main__ | Number of parsed components: 44
+2026-05-26 13:55:08,424 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: evaluation_main
+2026-05-26 13:55:08,425 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 13:55:08,425 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-05-26 13:55:08,425 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-05-26 13:55:08,426 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-05-26 13:55:08,448 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-2cf5-4w76-r9qv
+2026-05-26 13:55:08,448 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-g9r4-xpmj-mj65
+2026-05-26 13:55:08,448 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-q2c6-c6pm-g3gh
+2026-05-26 13:55:08,449 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5c6j-r48x-rmvq
+2026-05-26 13:55:08,449 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-f52g-6jhx-586p
+2026-05-26 13:55:08,449 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5cpq-8wj7-hf2v
+2026-05-26 13:55:08,449 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-jm77-qphf-c4w8
+2026-05-26 13:55:08,449 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-v8gr-m533-ghj9
+2026-05-26 13:55:08,450 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-442j-39wm-28r2
+2026-05-26 13:55:08,450 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5rrq-pxf6-6jx5
+2026-05-26 13:55:08,450 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-gf8q-jrpm-jvxq
+2026-05-26 13:55:08,450 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-4fx9-vc88-q2xc
+2026-05-26 13:55:08,452 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-05-26 13:55:08,463 | INFO | __main__ | Enrichment completed
+2026-05-26 13:55:08,464 | INFO | __main__ | Total component-CVE records: 276
+2026-05-26 13:55:08,465 | INFO | __main__ | Unique CVEs: 276
+2026-05-26 13:55:08,465 | INFO | __main__ | Unique components: 38
+2026-05-26 13:55:08,488 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_context\evaluation_main_full_context_enriched_records.json
+2026-05-26 13:55:08,569 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes.json
+2026-05-26 13:55:08,570 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes_20260526T115508Z.json
+2026-05-26 13:55:08,571 | INFO | src.context.pipeline | Running context integration for dataset: evaluation_main
+2026-05-26 13:55:08,571 | INFO | src.context.pipeline | Context path: data\context\evaluation_main_context_v1.yaml
+2026-05-26 13:55:08,586 | INFO | __main__ | Context integration completed
+2026-05-26 13:55:08,586 | INFO | __main__ | Contextualized component-CVE records: 276
+2026-05-26 13:55:08,587 | INFO | __main__ | Context matches - component_id: 276, purl: 0, defaulted: 0
+2026-05-26 13:55:08,613 | INFO | __main__ | Wrote context output: outputs\context\full_context\evaluation_main_full_context_contextualized_records.json
+2026-05-26 13:55:08,660 | INFO | __main__ | Wrote context change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_context_changes.json
+2026-05-26 13:55:08,660 | INFO | __main__ | Wrote context change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_context_changes_20260526T115508Z.json
+2026-05-26 13:55:08,661 | INFO | src.decision.pipeline | Running decision stage for dataset=evaluation_main mode=full_context
+2026-05-26 13:55:08,665 | INFO | __main__ | Decision stage completed
+2026-05-26 13:55:08,665 | INFO | __main__ | Decision records: 276
+2026-05-26 13:55:08,688 | INFO | __main__ | Wrote decision output: outputs\decisions\full_context\evaluation_main_full_context_decision_records.json
+2026-05-26 13:55:08,712 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes.json
+2026-05-26 13:55:08,712 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes_20260526T115508Z.json
+2026-05-26 13:55:08,713 | INFO | src.vex.pipeline | Running VEX stage for dataset=evaluation_main mode=full_context
+2026-05-26 13:55:08,716 | INFO | __main__ | VEX stage completed
+2026-05-26 13:55:08,716 | INFO | __main__ | VEX records: 276
+2026-05-26 13:55:08,757 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_context\evaluation_main_full_context_vex_records.json
+2026-05-26 13:55:08,758 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_context\historical\evaluation_main_full_context_vex_records_20260526T115508Z.json
+2026-05-26 13:55:08,797 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes.json
+2026-05-26 13:55:08,797 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes_20260526T115508Z.json
+2026-05-26 17:04:52,442 | INFO | __main__ | Pipeline initialized
+2026-05-26 17:04:52,443 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-05-26 17:04:52,443 | INFO | __main__ | Pipeline mode: full_no_context
+2026-05-26 17:04:52,444 | INFO | __main__ | Dataset: generated_test
+2026-05-26 17:04:52,480 | INFO | src.ingestion.spdx_parser | Parsed 14 components from SBOM: data\sboms\generated_spdx_with_vuln.json
+2026-05-26 17:04:52,480 | INFO | __main__ | SBOM ingestion completed
+2026-05-26 17:04:52,480 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_with_vuln.json
+2026-05-26 17:04:52,481 | INFO | __main__ | Number of parsed components: 14
+2026-05-26 17:04:52,483 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: generated_test
+2026-05-26 17:04:52,483 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_with_vuln.json
+2026-05-26 17:04:52,483 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_vuln.json
+2026-05-26 17:04:52,483 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-05-26 17:04:52,483 | INFO | src.ingestion.spdx_parser | Parsed 14 components from SBOM: data\sboms\generated_spdx_with_vuln.json
+2026-05-26 17:04:52,535 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-05-26 17:04:52,573 | INFO | __main__ | Enrichment completed
+2026-05-26 17:04:52,573 | INFO | __main__ | Total component-CVE records: 75
+2026-05-26 17:04:52,573 | INFO | __main__ | Unique CVEs: 75
+2026-05-26 17:04:52,574 | INFO | __main__ | Unique components: 9
+2026-05-26 17:04:52,593 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_no_context\generated_test_full_no_context_enriched_records.json
+2026-05-26 17:04:52,613 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_no_context\generated_test_full_no_context_enrichment_changes.json
+2026-05-26 17:04:52,613 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_no_context\generated_test_full_no_context_enrichment_changes_20260526T150452Z.json
+2026-05-26 17:04:52,613 | INFO | __main__ | Context stage bypassed for mode: full_no_context
+2026-05-26 17:04:52,614 | INFO | src.decision.pipeline | Running decision stage for dataset=generated_test mode=full_no_context
+2026-05-26 17:04:52,615 | INFO | __main__ | Decision stage completed
+2026-05-26 17:04:52,616 | INFO | __main__ | Decision records: 75
+2026-05-26 17:04:52,639 | INFO | __main__ | Wrote decision output: outputs\decisions\full_no_context\generated_test_full_no_context_decision_records.json
+2026-05-26 17:04:52,652 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_no_context\generated_test_full_no_context_decision_changes.json
+2026-05-26 17:04:52,652 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_no_context\generated_test_full_no_context_decision_changes_20260526T150452Z.json
+2026-05-26 17:04:52,653 | INFO | src.vex.pipeline | Running VEX stage for dataset=generated_test mode=full_no_context
+2026-05-26 17:04:52,654 | INFO | __main__ | VEX stage completed
+2026-05-26 17:04:52,654 | INFO | __main__ | VEX records: 75
+2026-05-26 17:04:52,681 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_no_context\generated_test_full_no_context_vex_records.json
+2026-05-26 17:04:52,681 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_no_context\historical\generated_test_full_no_context_vex_records_20260526T150452Z.json
+2026-05-26 17:04:52,700 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_no_context\generated_test_full_no_context_vex_changes.json
+2026-05-26 17:04:52,700 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_no_context\generated_test_full_no_context_vex_changes_20260526T150452Z.json
+2026-05-26 17:07:26,678 | INFO | __main__ | Pipeline initialized
+2026-05-26 17:07:26,679 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-05-26 17:07:26,679 | INFO | __main__ | Pipeline mode: full_context
+2026-05-26 17:07:26,679 | INFO | __main__ | Dataset: generated_test
+2026-05-26 17:07:26,682 | INFO | src.ingestion.spdx_parser | Parsed 14 components from SBOM: data\sboms\generated_spdx_with_vuln.json
+2026-05-26 17:07:26,682 | INFO | __main__ | SBOM ingestion completed
+2026-05-26 17:07:26,682 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_with_vuln.json
+2026-05-26 17:07:26,683 | INFO | __main__ | Number of parsed components: 14
+2026-05-26 17:07:26,684 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: generated_test
+2026-05-26 17:07:26,684 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_with_vuln.json
+2026-05-26 17:07:26,684 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_vuln.json
+2026-05-26 17:07:26,684 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-05-26 17:07:26,684 | INFO | src.ingestion.spdx_parser | Parsed 14 components from SBOM: data\sboms\generated_spdx_with_vuln.json
+2026-05-26 17:07:26,693 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-05-26 17:07:26,702 | INFO | __main__ | Enrichment completed
+2026-05-26 17:07:26,703 | INFO | __main__ | Total component-CVE records: 75
+2026-05-26 17:07:26,703 | INFO | __main__ | Unique CVEs: 75
+2026-05-26 17:07:26,703 | INFO | __main__ | Unique components: 9
+2026-05-26 17:07:26,727 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_context\generated_test_full_context_enriched_records.json
+2026-05-26 17:07:26,747 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_context\generated_test_full_context_enrichment_changes.json
+2026-05-26 17:07:26,747 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_context\generated_test_full_context_enrichment_changes_20260526T150726Z.json
+2026-05-26 17:07:26,748 | INFO | src.context.pipeline | Running context integration for dataset: generated_test
+2026-05-26 17:07:26,748 | INFO | src.context.pipeline | Context path: data\context\generated_test_context_v2.yaml
+2026-05-26 17:07:26,770 | INFO | __main__ | Context integration completed
+2026-05-26 17:07:26,770 | INFO | __main__ | Contextualized component-CVE records: 75
+2026-05-26 17:07:26,770 | INFO | __main__ | Context matches - component_id: 75, purl: 0, defaulted: 0
+2026-05-26 17:07:26,794 | INFO | __main__ | Wrote context output: outputs\context\full_context\generated_test_full_context_contextualized_records.json
+2026-05-26 17:07:26,813 | INFO | __main__ | Wrote context change report (latest): outputs\reclassification\full_context\generated_test_full_context_context_changes.json
+2026-05-26 17:07:26,813 | INFO | __main__ | Wrote context change report (versioned): outputs\reclassification\full_context\generated_test_full_context_context_changes_20260526T150726Z.json
+2026-05-26 17:07:26,813 | INFO | src.decision.pipeline | Running decision stage for dataset=generated_test mode=full_context
+2026-05-26 17:07:26,816 | INFO | __main__ | Decision stage completed
+2026-05-26 17:07:26,816 | INFO | __main__ | Decision records: 75
+2026-05-26 17:07:26,833 | INFO | __main__ | Wrote decision output: outputs\decisions\full_context\generated_test_full_context_decision_records.json
+2026-05-26 17:07:26,853 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_context\generated_test_full_context_decision_changes.json
+2026-05-26 17:07:26,853 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_context\generated_test_full_context_decision_changes_20260526T150726Z.json
+2026-05-26 17:07:26,853 | INFO | src.vex.pipeline | Running VEX stage for dataset=generated_test mode=full_context
+2026-05-26 17:07:26,855 | INFO | __main__ | VEX stage completed
+2026-05-26 17:07:26,855 | INFO | __main__ | VEX records: 75
+2026-05-26 17:07:26,871 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_context\generated_test_full_context_vex_records.json
+2026-05-26 17:07:26,872 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_context\historical\generated_test_full_context_vex_records_20260526T150726Z.json
+2026-05-26 17:07:26,889 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_context\generated_test_full_context_vex_changes.json
+2026-05-26 17:07:26,889 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_context\generated_test_full_context_vex_changes_20260526T150726Z.json
+2026-05-26 17:08:22,974 | INFO | __main__ | Pipeline initialized
+2026-05-26 17:08:22,974 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-05-26 17:08:22,974 | INFO | __main__ | Pipeline mode: full_context
+2026-05-26 17:08:22,974 | INFO | __main__ | Dataset: generated_test
+2026-05-26 17:08:22,975 | INFO | src.ingestion.spdx_parser | Parsed 14 components from SBOM: data\sboms\generated_spdx_with_vuln.json
+2026-05-26 17:08:22,975 | INFO | __main__ | SBOM ingestion completed
+2026-05-26 17:08:22,975 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_with_vuln.json
+2026-05-26 17:08:22,976 | INFO | __main__ | Number of parsed components: 14
+2026-05-26 17:08:22,977 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: generated_test
+2026-05-26 17:08:22,977 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_with_vuln.json
+2026-05-26 17:08:22,977 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_vuln.json
+2026-05-26 17:08:22,977 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-05-26 17:08:22,977 | INFO | src.ingestion.spdx_parser | Parsed 14 components from SBOM: data\sboms\generated_spdx_with_vuln.json
+2026-05-26 17:08:22,982 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-05-26 17:08:22,992 | INFO | __main__ | Enrichment completed
+2026-05-26 17:08:22,992 | INFO | __main__ | Total component-CVE records: 75
+2026-05-26 17:08:22,992 | INFO | __main__ | Unique CVEs: 75
+2026-05-26 17:08:22,992 | INFO | __main__ | Unique components: 9
+2026-05-26 17:08:22,998 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_context\generated_test_full_context_enriched_records.json
+2026-05-26 17:08:23,026 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_context\generated_test_full_context_enrichment_changes.json
+2026-05-26 17:08:23,026 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_context\generated_test_full_context_enrichment_changes_20260526T150823Z.json
+2026-05-26 17:08:23,027 | INFO | src.context.pipeline | Running context integration for dataset: generated_test
+2026-05-26 17:08:23,027 | INFO | src.context.pipeline | Context path: data\context\generated_test_context_v2.yaml
+2026-05-26 17:08:23,037 | INFO | __main__ | Context integration completed
+2026-05-26 17:08:23,037 | INFO | __main__ | Contextualized component-CVE records: 75
+2026-05-26 17:08:23,038 | INFO | __main__ | Context matches - component_id: 75, purl: 0, defaulted: 0
+2026-05-26 17:08:23,046 | INFO | __main__ | Wrote context output: outputs\context\full_context\generated_test_full_context_contextualized_records.json
+2026-05-26 17:08:23,059 | INFO | __main__ | Wrote context change report (latest): outputs\reclassification\full_context\generated_test_full_context_context_changes.json
+2026-05-26 17:08:23,059 | INFO | __main__ | Wrote context change report (versioned): outputs\reclassification\full_context\generated_test_full_context_context_changes_20260526T150823Z.json
+2026-05-26 17:08:23,060 | INFO | src.decision.pipeline | Running decision stage for dataset=generated_test mode=full_context
+2026-05-26 17:08:23,062 | INFO | __main__ | Decision stage completed
+2026-05-26 17:08:23,062 | INFO | __main__ | Decision records: 75
+2026-05-26 17:08:23,069 | INFO | __main__ | Wrote decision output: outputs\decisions\full_context\generated_test_full_context_decision_records.json
+2026-05-26 17:08:23,087 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_context\generated_test_full_context_decision_changes.json
+2026-05-26 17:08:23,087 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_context\generated_test_full_context_decision_changes_20260526T150823Z.json
+2026-05-26 17:08:23,088 | INFO | src.vex.pipeline | Running VEX stage for dataset=generated_test mode=full_context
+2026-05-26 17:08:23,088 | INFO | __main__ | VEX stage completed
+2026-05-26 17:08:23,089 | INFO | __main__ | VEX records: 75
+2026-05-26 17:08:23,101 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_context\generated_test_full_context_vex_records.json
+2026-05-26 17:08:23,101 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_context\historical\generated_test_full_context_vex_records_20260526T150823Z.json
+2026-05-26 17:08:23,115 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_context\generated_test_full_context_vex_changes.json
+2026-05-26 17:08:23,116 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_context\generated_test_full_context_vex_changes_20260526T150823Z.json
+2026-06-13 15:06:02,648 | INFO | __main__ | Pipeline initialized
+2026-06-13 15:06:02,648 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-06-13 15:06:02,649 | INFO | __main__ | Pipeline mode: full_context
+2026-06-13 15:06:02,649 | INFO | __main__ | Dataset: evaluation_main
+2026-06-13 15:06:02,650 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 15:06:02,650 | INFO | __main__ | SBOM ingestion completed
+2026-06-13 15:06:02,650 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_evaluation_main.json
+2026-06-13 15:06:02,651 | INFO | __main__ | Number of parsed components: 44
+2026-06-13 15:06:02,652 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: evaluation_main
+2026-06-13 15:06:02,652 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 15:06:02,652 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-06-13 15:06:02,652 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-06-13 15:06:02,653 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 15:06:02,670 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-2cf5-4w76-r9qv
+2026-06-13 15:06:02,670 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-g9r4-xpmj-mj65
+2026-06-13 15:06:02,670 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-q2c6-c6pm-g3gh
+2026-06-13 15:06:02,670 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5c6j-r48x-rmvq
+2026-06-13 15:06:02,672 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-f52g-6jhx-586p
+2026-06-13 15:06:02,672 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5cpq-8wj7-hf2v
+2026-06-13 15:06:02,672 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-jm77-qphf-c4w8
+2026-06-13 15:06:02,672 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-v8gr-m533-ghj9
+2026-06-13 15:06:02,672 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-442j-39wm-28r2
+2026-06-13 15:06:02,672 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5rrq-pxf6-6jx5
+2026-06-13 15:06:02,672 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-gf8q-jrpm-jvxq
+2026-06-13 15:06:02,673 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-4fx9-vc88-q2xc
+2026-06-13 15:06:02,674 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-06-13 15:06:02,685 | INFO | __main__ | Enrichment completed
+2026-06-13 15:06:02,685 | INFO | __main__ | Total component-CVE records: 276
+2026-06-13 15:06:02,685 | INFO | __main__ | Unique CVEs: 276
+2026-06-13 15:06:02,685 | INFO | __main__ | Unique components: 38
+2026-06-13 15:06:02,703 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_context\evaluation_main_full_context_enriched_records.json
+2026-06-13 15:06:02,723 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes.json
+2026-06-13 15:06:02,723 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes_20260613T130602Z.json
+2026-06-13 15:06:02,723 | INFO | src.context.pipeline | Running context integration for dataset: evaluation_main
+2026-06-13 15:06:02,724 | INFO | src.context.pipeline | Context path: data\context\evaluation_main_context_v1.yaml
+2026-06-13 15:06:02,751 | INFO | __main__ | Context integration completed
+2026-06-13 15:06:02,752 | INFO | __main__ | Contextualized component-CVE records: 276
+2026-06-13 15:06:02,752 | INFO | __main__ | Context matches - component_id: 276, purl: 0, defaulted: 0
+2026-06-13 15:06:02,770 | INFO | __main__ | Wrote context output: outputs\context\full_context\evaluation_main_full_context_contextualized_records.json
+2026-06-13 15:06:02,793 | INFO | __main__ | Wrote context change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_context_changes.json
+2026-06-13 15:06:02,793 | INFO | __main__ | Wrote context change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_context_changes_20260613T130602Z.json
+2026-06-13 15:06:02,793 | INFO | src.decision.pipeline | Running decision stage for dataset=evaluation_main mode=full_context
+2026-06-13 15:06:02,800 | INFO | __main__ | Decision stage completed
+2026-06-13 15:06:02,800 | INFO | __main__ | Decision records: 276
+2026-06-13 15:06:02,835 | INFO | __main__ | Wrote decision output: outputs\decisions\full_context\evaluation_main_full_context_decision_records.json
+2026-06-13 15:06:02,854 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes.json
+2026-06-13 15:06:02,855 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes_20260613T130602Z.json
+2026-06-13 15:06:02,856 | INFO | src.vex.pipeline | Running VEX stage for dataset=evaluation_main mode=full_context
+2026-06-13 15:06:02,859 | INFO | __main__ | VEX stage completed
+2026-06-13 15:06:02,859 | INFO | __main__ | VEX records: 276
+2026-06-13 15:06:02,933 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_context\evaluation_main_full_context_vex_records.json
+2026-06-13 15:06:02,936 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_context\historical\evaluation_main_full_context_vex_records_20260613T130602Z.json
+2026-06-13 15:06:03,068 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes.json
+2026-06-13 15:06:03,068 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes_20260613T130603Z.json
+2026-06-13 15:15:07,433 | INFO | __main__ | Pipeline initialized
+2026-06-13 15:15:07,434 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-06-13 15:15:07,434 | INFO | __main__ | Pipeline mode: cvss_only
+2026-06-13 15:15:07,434 | INFO | __main__ | Dataset: evaluation_main
+2026-06-13 15:15:07,435 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 15:15:07,435 | INFO | __main__ | SBOM ingestion completed
+2026-06-13 15:15:07,435 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_evaluation_main.json
+2026-06-13 15:15:07,435 | INFO | __main__ | Number of parsed components: 44
+2026-06-13 15:15:07,436 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: evaluation_main
+2026-06-13 15:15:07,436 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 15:15:07,436 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-06-13 15:15:07,436 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-06-13 15:15:07,437 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 15:15:07,453 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-2cf5-4w76-r9qv
+2026-06-13 15:15:07,453 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-g9r4-xpmj-mj65
+2026-06-13 15:15:07,453 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-q2c6-c6pm-g3gh
+2026-06-13 15:15:07,454 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5c6j-r48x-rmvq
+2026-06-13 15:15:07,454 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-f52g-6jhx-586p
+2026-06-13 15:15:07,454 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5cpq-8wj7-hf2v
+2026-06-13 15:15:07,454 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-jm77-qphf-c4w8
+2026-06-13 15:15:07,454 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-v8gr-m533-ghj9
+2026-06-13 15:15:07,454 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-442j-39wm-28r2
+2026-06-13 15:15:07,455 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5rrq-pxf6-6jx5
+2026-06-13 15:15:07,455 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-gf8q-jrpm-jvxq
+2026-06-13 15:15:07,455 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-4fx9-vc88-q2xc
+2026-06-13 15:15:07,456 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-06-13 15:15:07,467 | INFO | __main__ | Enrichment completed
+2026-06-13 15:15:07,467 | INFO | __main__ | Total component-CVE records: 276
+2026-06-13 15:15:07,468 | INFO | __main__ | Unique CVEs: 276
+2026-06-13 15:15:07,468 | INFO | __main__ | Unique components: 38
+2026-06-13 15:15:07,485 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\cvss_only\evaluation_main_cvss_only_enriched_records.json
+2026-06-13 15:15:07,512 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\cvss_only\evaluation_main_cvss_only_enrichment_changes.json
+2026-06-13 15:15:07,512 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\cvss_only\evaluation_main_cvss_only_enrichment_changes_20260613T131507Z.json
+2026-06-13 15:15:07,513 | INFO | __main__ | Context stage bypassed for mode: cvss_only
+2026-06-13 15:15:07,513 | INFO | src.decision.pipeline | Running decision stage for dataset=evaluation_main mode=cvss_only
+2026-06-13 15:15:07,515 | INFO | __main__ | Decision stage completed
+2026-06-13 15:15:07,515 | INFO | __main__ | Decision records: 276
+2026-06-13 15:15:07,532 | INFO | __main__ | Wrote decision output: outputs\decisions\cvss_only\evaluation_main_cvss_only_decision_records.json
+2026-06-13 15:15:07,555 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\cvss_only\evaluation_main_cvss_only_decision_changes.json
+2026-06-13 15:15:07,555 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\cvss_only\evaluation_main_cvss_only_decision_changes_20260613T131507Z.json
+2026-06-13 15:15:07,555 | INFO | src.vex.pipeline | Running VEX stage for dataset=evaluation_main mode=cvss_only
+2026-06-13 15:15:07,558 | INFO | __main__ | VEX stage completed
+2026-06-13 15:15:07,559 | INFO | __main__ | VEX records: 276
+2026-06-13 15:15:07,594 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\cvss_only\evaluation_main_cvss_only_vex_records.json
+2026-06-13 15:15:07,594 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\cvss_only\historical\evaluation_main_cvss_only_vex_records_20260613T131507Z.json
+2026-06-13 15:15:07,616 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\cvss_only\evaluation_main_cvss_only_vex_changes.json
+2026-06-13 15:15:07,616 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\cvss_only\evaluation_main_cvss_only_vex_changes_20260613T131507Z.json
+2026-06-13 15:15:28,386 | INFO | __main__ | Pipeline initialized
+2026-06-13 15:15:28,387 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-06-13 15:15:28,387 | INFO | __main__ | Pipeline mode: full_no_context
+2026-06-13 15:15:28,387 | INFO | __main__ | Dataset: evaluation_main
+2026-06-13 15:15:28,388 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 15:15:28,389 | INFO | __main__ | SBOM ingestion completed
+2026-06-13 15:15:28,389 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_evaluation_main.json
+2026-06-13 15:15:28,389 | INFO | __main__ | Number of parsed components: 44
+2026-06-13 15:15:28,390 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: evaluation_main
+2026-06-13 15:15:28,390 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 15:15:28,390 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-06-13 15:15:28,390 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-06-13 15:15:28,391 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 15:15:28,407 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-2cf5-4w76-r9qv
+2026-06-13 15:15:28,408 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-g9r4-xpmj-mj65
+2026-06-13 15:15:28,408 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-q2c6-c6pm-g3gh
+2026-06-13 15:15:28,408 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5c6j-r48x-rmvq
+2026-06-13 15:15:28,408 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-f52g-6jhx-586p
+2026-06-13 15:15:28,409 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5cpq-8wj7-hf2v
+2026-06-13 15:15:28,409 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-jm77-qphf-c4w8
+2026-06-13 15:15:28,409 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-v8gr-m533-ghj9
+2026-06-13 15:15:28,409 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-442j-39wm-28r2
+2026-06-13 15:15:28,410 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5rrq-pxf6-6jx5
+2026-06-13 15:15:28,410 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-gf8q-jrpm-jvxq
+2026-06-13 15:15:28,410 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-4fx9-vc88-q2xc
+2026-06-13 15:15:28,411 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-06-13 15:15:28,422 | INFO | __main__ | Enrichment completed
+2026-06-13 15:15:28,422 | INFO | __main__ | Total component-CVE records: 276
+2026-06-13 15:15:28,422 | INFO | __main__ | Unique CVEs: 276
+2026-06-13 15:15:28,422 | INFO | __main__ | Unique components: 38
+2026-06-13 15:15:28,441 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_no_context\evaluation_main_full_no_context_enriched_records.json
+2026-06-13 15:15:28,461 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_no_context\evaluation_main_full_no_context_enrichment_changes.json
+2026-06-13 15:15:28,461 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_no_context\evaluation_main_full_no_context_enrichment_changes_20260613T131528Z.json
+2026-06-13 15:15:28,462 | INFO | __main__ | Context stage bypassed for mode: full_no_context
+2026-06-13 15:15:28,462 | INFO | src.decision.pipeline | Running decision stage for dataset=evaluation_main mode=full_no_context
+2026-06-13 15:15:28,467 | INFO | __main__ | Decision stage completed
+2026-06-13 15:15:28,468 | INFO | __main__ | Decision records: 276
+2026-06-13 15:15:28,489 | INFO | __main__ | Wrote decision output: outputs\decisions\full_no_context\evaluation_main_full_no_context_decision_records.json
+2026-06-13 15:15:28,511 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_no_context\evaluation_main_full_no_context_decision_changes.json
+2026-06-13 15:15:28,511 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_no_context\evaluation_main_full_no_context_decision_changes_20260613T131528Z.json
+2026-06-13 15:15:28,512 | INFO | src.vex.pipeline | Running VEX stage for dataset=evaluation_main mode=full_no_context
+2026-06-13 15:15:28,513 | INFO | __main__ | VEX stage completed
+2026-06-13 15:15:28,514 | INFO | __main__ | VEX records: 276
+2026-06-13 15:15:28,552 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_no_context\evaluation_main_full_no_context_vex_records.json
+2026-06-13 15:15:28,552 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_no_context\historical\evaluation_main_full_no_context_vex_records_20260613T131528Z.json
+2026-06-13 15:15:28,574 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_no_context\evaluation_main_full_no_context_vex_changes.json
+2026-06-13 15:15:28,574 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_no_context\evaluation_main_full_no_context_vex_changes_20260613T131528Z.json
+2026-06-13 15:51:42,068 | INFO | __main__ | Pipeline initialized
+2026-06-13 15:51:42,069 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-06-13 15:51:42,069 | INFO | __main__ | Pipeline mode: full_context
+2026-06-13 15:51:42,069 | INFO | __main__ | Dataset: evaluation_main
+2026-06-13 15:51:42,070 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 15:51:42,070 | INFO | __main__ | SBOM ingestion completed
+2026-06-13 15:51:42,070 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_evaluation_main.json
+2026-06-13 15:51:42,070 | INFO | __main__ | Number of parsed components: 44
+2026-06-13 15:51:42,071 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: evaluation_main
+2026-06-13 15:51:42,071 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 15:51:42,072 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-06-13 15:51:42,072 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-06-13 15:51:42,072 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 15:51:42,087 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-2cf5-4w76-r9qv
+2026-06-13 15:51:42,088 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-g9r4-xpmj-mj65
+2026-06-13 15:51:42,088 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-q2c6-c6pm-g3gh
+2026-06-13 15:51:42,088 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5c6j-r48x-rmvq
+2026-06-13 15:51:42,088 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-f52g-6jhx-586p
+2026-06-13 15:51:42,089 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5cpq-8wj7-hf2v
+2026-06-13 15:51:42,089 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-jm77-qphf-c4w8
+2026-06-13 15:51:42,089 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-v8gr-m533-ghj9
+2026-06-13 15:51:42,089 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-442j-39wm-28r2
+2026-06-13 15:51:42,089 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5rrq-pxf6-6jx5
+2026-06-13 15:51:42,089 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-gf8q-jrpm-jvxq
+2026-06-13 15:51:42,090 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-4fx9-vc88-q2xc
+2026-06-13 15:51:42,091 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-06-13 15:51:42,101 | INFO | __main__ | Enrichment completed
+2026-06-13 15:51:42,102 | INFO | __main__ | Total component-CVE records: 276
+2026-06-13 15:51:42,102 | INFO | __main__ | Unique CVEs: 276
+2026-06-13 15:51:42,102 | INFO | __main__ | Unique components: 38
+2026-06-13 15:51:42,120 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_context\evaluation_main_full_context_enriched_records.json
+2026-06-13 15:51:42,137 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes.json
+2026-06-13 15:51:42,138 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes_20260613T135142Z.json
+2026-06-13 15:51:42,138 | INFO | src.context.pipeline | Running context integration for dataset: evaluation_main
+2026-06-13 15:51:42,138 | INFO | src.context.pipeline | Context path: data\context\evaluation_main_context_v1.yaml
+2026-06-13 15:51:42,153 | INFO | __main__ | Context integration completed
+2026-06-13 15:51:42,154 | INFO | __main__ | Contextualized component-CVE records: 276
+2026-06-13 15:51:42,154 | INFO | __main__ | Context matches - component_id: 276, purl: 0, defaulted: 0
+2026-06-13 15:51:42,213 | INFO | __main__ | Wrote context output: outputs\context\full_context\evaluation_main_full_context_contextualized_records.json
+2026-06-13 15:51:42,235 | INFO | __main__ | Wrote context change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_context_changes.json
+2026-06-13 15:51:42,235 | INFO | __main__ | Wrote context change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_context_changes_20260613T135142Z.json
+2026-06-13 15:51:42,235 | INFO | src.decision.pipeline | Running decision stage for dataset=evaluation_main mode=full_context
+2026-06-13 15:51:42,239 | INFO | __main__ | Decision stage completed
+2026-06-13 15:51:42,239 | INFO | __main__ | Decision records: 276
+2026-06-13 15:51:42,264 | INFO | __main__ | Wrote decision output: outputs\decisions\full_context\evaluation_main_full_context_decision_records.json
+2026-06-13 15:51:42,291 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes.json
+2026-06-13 15:51:42,291 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes_20260613T135142Z.json
+2026-06-13 15:51:42,291 | INFO | src.vex.pipeline | Running VEX stage for dataset=evaluation_main mode=full_context
+2026-06-13 15:51:42,293 | INFO | __main__ | VEX stage completed
+2026-06-13 15:51:42,293 | INFO | __main__ | VEX records: 276
+2026-06-13 15:51:42,336 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_context\evaluation_main_full_context_vex_records.json
+2026-06-13 15:51:42,337 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_context\historical\evaluation_main_full_context_vex_records_20260613T135142Z.json
+2026-06-13 15:51:42,367 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes.json
+2026-06-13 15:51:42,368 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes_20260613T135142Z.json
+2026-06-13 16:00:36,247 | INFO | __main__ | Pipeline initialized
+2026-06-13 16:00:36,247 | INFO | __main__ | Configuration loaded from: config\settings.yaml
+2026-06-13 16:00:36,248 | INFO | __main__ | Pipeline mode: full_context
+2026-06-13 16:00:36,248 | INFO | __main__ | Dataset: evaluation_main
+2026-06-13 16:00:36,249 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 16:00:36,249 | INFO | __main__ | SBOM ingestion completed
+2026-06-13 16:00:36,250 | INFO | __main__ | SBOM path: data/sboms/generated_spdx_evaluation_main.json
+2026-06-13 16:00:36,250 | INFO | __main__ | Number of parsed components: 44
+2026-06-13 16:00:36,251 | INFO | src.enrichment.pipeline | Running P4.3 enrichment for dataset: evaluation_main
+2026-06-13 16:00:36,251 | INFO | src.enrichment.pipeline | SBOM path: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 16:00:36,251 | INFO | src.enrichment.pipeline | Grype path: data\mappings\grype_generated_spdx_evaluation_main.json
+2026-06-13 16:00:36,251 | INFO | src.enrichment.pipeline | KEV cache path: data\enrichment\KEV\kev_raw.json
+2026-06-13 16:00:36,252 | INFO | src.ingestion.spdx_parser | Parsed 44 components from SBOM: data\sboms\generated_spdx_evaluation_main.json
+2026-06-13 16:00:36,274 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-2cf5-4w76-r9qv
+2026-06-13 16:00:36,275 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-g9r4-xpmj-mj65
+2026-06-13 16:00:36,275 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-q2c6-c6pm-g3gh
+2026-06-13 16:00:36,285 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5c6j-r48x-rmvq
+2026-06-13 16:00:36,286 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-f52g-6jhx-586p
+2026-06-13 16:00:36,286 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5cpq-8wj7-hf2v
+2026-06-13 16:00:36,286 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-jm77-qphf-c4w8
+2026-06-13 16:00:36,286 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-v8gr-m533-ghj9
+2026-06-13 16:00:36,286 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-442j-39wm-28r2
+2026-06-13 16:00:36,286 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-5rrq-pxf6-6jx5
+2026-06-13 16:00:36,294 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-gf8q-jrpm-jvxq
+2026-06-13 16:00:36,294 | INFO | src.enrichment.grype_loader | Skipping Grype match without usable CVE identifier: GHSA-4fx9-vc88-q2xc
+2026-06-13 16:00:36,296 | INFO | src.enrichment.kev | Loading KEV catalog from cache: data\enrichment\KEV\kev_raw.json
+2026-06-13 16:00:36,334 | INFO | __main__ | Enrichment completed
+2026-06-13 16:00:36,341 | INFO | __main__ | Total component-CVE records: 276
+2026-06-13 16:00:36,341 | INFO | __main__ | Unique CVEs: 276
+2026-06-13 16:00:36,341 | INFO | __main__ | Unique components: 38
+2026-06-13 16:00:36,367 | INFO | __main__ | Wrote enrichment output: outputs\enrichment\full_context\evaluation_main_full_context_enriched_records.json
+2026-06-13 16:00:36,402 | INFO | __main__ | Wrote enrichment change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes.json
+2026-06-13 16:00:36,402 | INFO | __main__ | Wrote enrichment change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_enrichment_changes_20260613T140036Z.json
+2026-06-13 16:00:36,402 | INFO | src.context.pipeline | Running context integration for dataset: evaluation_main
+2026-06-13 16:00:36,402 | INFO | src.context.pipeline | Context path: data\context\evaluation_main_context_v1.yaml
+2026-06-13 16:00:36,419 | INFO | __main__ | Context integration completed
+2026-06-13 16:00:36,419 | INFO | __main__ | Contextualized component-CVE records: 276
+2026-06-13 16:00:36,419 | INFO | __main__ | Context matches - component_id: 276, purl: 0, defaulted: 0
+2026-06-13 16:00:36,438 | INFO | __main__ | Wrote context output: outputs\context\full_context\evaluation_main_full_context_contextualized_records.json
+2026-06-13 16:00:36,458 | INFO | __main__ | Wrote context change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_context_changes.json
+2026-06-13 16:00:36,459 | INFO | __main__ | Wrote context change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_context_changes_20260613T140036Z.json
+2026-06-13 16:00:36,459 | INFO | src.decision.pipeline | Running decision stage for dataset=evaluation_main mode=full_context
+2026-06-13 16:00:36,463 | INFO | __main__ | Decision stage completed
+2026-06-13 16:00:36,463 | INFO | __main__ | Decision records: 276
+2026-06-13 16:00:36,483 | INFO | __main__ | Wrote decision output: outputs\decisions\full_context\evaluation_main_full_context_decision_records.json
+2026-06-13 16:00:36,501 | INFO | __main__ | Wrote decision change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes.json
+2026-06-13 16:00:36,501 | INFO | __main__ | Wrote decision change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_decision_changes_20260613T140036Z.json
+2026-06-13 16:00:36,501 | INFO | src.vex.pipeline | Running VEX stage for dataset=evaluation_main mode=full_context
+2026-06-13 16:00:36,503 | INFO | __main__ | VEX stage completed
+2026-06-13 16:00:36,504 | INFO | __main__ | VEX records: 276
+2026-06-13 16:00:36,541 | INFO | __main__ | Wrote VEX output (latest): outputs\vex\full_context\evaluation_main_full_context_vex_records.json
+2026-06-13 16:00:36,541 | INFO | __main__ | Wrote VEX output (versioned): outputs\vex\full_context\historical\evaluation_main_full_context_vex_records_20260613T140036Z.json
+2026-06-13 16:00:36,569 | INFO | __main__ | Wrote vex change report (latest): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes.json
+2026-06-13 16:00:36,569 | INFO | __main__ | Wrote vex change report (versioned): outputs\reclassification\full_context\evaluation_main_full_context_vex_changes_20260613T140036Z.json

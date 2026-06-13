@@ -1,0 +1,39 @@
+{
+  "s3_ctx_v1": {
+    "record_count": 276,
+    "decision_counts": {
+      "defer": 30,
+      "immediate": 7,
+      "out_of_cycle": 18,
+      "scheduled": 221
+    },
+    "binary_counts": {
+      "positive": 246,
+      "negative": 30
+    }
+  },
+  "s4_ctx_v2": {
+    "record_count": 276,
+    "decision_counts": {
+      "defer": 241,
+      "out_of_cycle": 21,
+      "scheduled": 14
+    },
+    "binary_counts": {
+      "positive": 35,
+      "negative": 241
+    }
+  },
+  "s5_ctx_v3": {
+    "record_count": 276,
+    "decision_counts": {
+      "immediate": 12,
+      "out_of_cycle": 17,
+      "scheduled": 247
+    },
+    "binary_counts": {
+      "positive": 276,
+      "negative": 0
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "OK",
+  "status-code": 200,
+  "version": "1.0",
+  "access": "public",
+  "total": 2,
+  "offset": 0,
+  "limit": 100,
+  "data": [
+    {
+      "cve": "CVE-2021-45046",
+      "epss": "0.719510000",
+      "percentile": "0.990730000",
+      "date": "2022-03-05"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "epss": "0.944020000",
+      "percentile": "0.999440000",
+      "date": "2022-03-05"
+    }
+  ]
+}

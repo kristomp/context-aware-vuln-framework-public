@@ -1,0 +1,39 @@
+{
+  "cvss_only": {
+    "record_count": 276,
+    "decision_counts": {
+      "defer": 5,
+      "immediate": 51,
+      "out_of_cycle": 131,
+      "scheduled": 89
+    },
+    "binary_counts": {
+      "positive": 271,
+      "negative": 5
+    }
+  },
+  "full_no_context": {
+    "record_count": 276,
+    "decision_counts": {
+      "out_of_cycle": 19,
+      "scheduled": 257
+    },
+    "binary_counts": {
+      "positive": 276,
+      "negative": 0
+    }
+  },
+  "full_context": {
+    "record_count": 276,
+    "decision_counts": {
+      "defer": 30,
+      "immediate": 7,
+      "out_of_cycle": 18,
+      "scheduled": 221
+    },
+    "binary_counts": {
+      "positive": 246,
+      "negative": 30
+    }
+  }
+}

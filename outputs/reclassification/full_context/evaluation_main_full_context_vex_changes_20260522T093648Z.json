@@ -1,0 +1,289 @@
+{
+  "stage": "vex",
+  "dataset": "evaluation_main",
+  "generated_at_utc": "2026-05-22T09:36:48.977322+00:00",
+  "summary": {
+    "previous_record_count": 276,
+    "current_record_count": 276,
+    "added": 0,
+    "removed": 0,
+    "changed": 30,
+    "unchanged": 246
+  },
+  "changes": {
+    "added_record_keys": [],
+    "removed_record_keys": [],
+    "changed_records": [
+      {
+        "record_key": "SPDXRef-Package-008::CVE-2021-42550",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-008::CVE-2023-6378",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-008::CVE-2024-12798",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-008::CVE-2024-12801",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-008::CVE-2025-11226",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-008::CVE-2026-1225",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-009::CVE-2020-8908",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-009::CVE-2023-2976",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-024::CVE-2021-23343",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-025::CVE-2021-3807",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2018-20834",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2021-32803",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2021-37701",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2021-37712",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2021-37713",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2024-28863",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2026-23745",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2026-23950",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2026-24842",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2026-26960",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2026-29786",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2026-31802",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-027::CVE-2022-24785",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-027::CVE-2022-31129",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-028::CVE-2019-20149",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-039::CVE-2022-40897",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-039::CVE-2024-6345",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-039::CVE-2025-47273",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-042::CVE-2021-32840",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-042::CVE-2021-32842",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "not_affected"
+          }
+        }
+      }
+    ]
+  }
+}

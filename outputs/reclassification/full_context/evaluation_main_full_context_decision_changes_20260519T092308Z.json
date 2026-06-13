@@ -1,0 +1,370 @@
+{
+  "stage": "decision",
+  "dataset": "evaluation_main",
+  "generated_at_utc": "2026-05-19T09:23:08.324065+00:00",
+  "summary": {
+    "previous_record_count": 270,
+    "current_record_count": 270,
+    "added": 0,
+    "removed": 0,
+    "changed": 39,
+    "unchanged": 231
+  },
+  "changes": {
+    "added_record_keys": [],
+    "removed_record_keys": [],
+    "changed_records": [
+      {
+        "record_key": "SPDXRef-Package-002::CVE-2021-44228",
+        "fields": {
+          "decision": {
+            "before": "immediate",
+            "after": "out_of_cycle"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-002::CVE-2021-45046",
+        "fields": {
+          "decision": {
+            "before": "immediate",
+            "after": "out_of_cycle"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-9547",
+        "fields": {
+          "decision": {
+            "before": "out_of_cycle",
+            "after": "scheduled"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-003::CVE-2020-9548",
+        "fields": {
+          "decision": {
+            "before": "immediate",
+            "after": "out_of_cycle"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-004::CVE-2022-1471",
+        "fields": {
+          "decision": {
+            "before": "immediate",
+            "after": "out_of_cycle"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-005::CVE-2015-6420",
+        "fields": {
+          "decision": {
+            "before": "out_of_cycle",
+            "after": "scheduled"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-008::CVE-2021-42550",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-008::CVE-2023-6378",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-008::CVE-2024-12798",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-008::CVE-2024-12801",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-008::CVE-2025-11226",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-008::CVE-2026-1225",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-009::CVE-2020-8908",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-009::CVE-2023-2976",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-019::CVE-2019-19919",
+        "fields": {
+          "decision": {
+            "before": "out_of_cycle",
+            "after": "scheduled"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-024::CVE-2021-23343",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-025::CVE-2021-3807",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2018-20834",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2021-32803",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2021-37701",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2021-37712",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2021-37713",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2024-28863",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2026-23745",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2026-23950",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2026-24842",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2026-26960",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2026-29786",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-026::CVE-2026-31802",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-027::CVE-2022-24785",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-027::CVE-2022-31129",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-028::CVE-2019-20149",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-034::CVE-2023-4863",
+        "fields": {
+          "decision": {
+            "before": "immediate",
+            "after": "out_of_cycle"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-035::CVE-2020-14343",
+        "fields": {
+          "decision": {
+            "before": "out_of_cycle",
+            "after": "scheduled"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-039::CVE-2022-40897",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-039::CVE-2024-6345",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-039::CVE-2025-47273",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-042::CVE-2021-32840",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-042::CVE-2021-32842",
+        "fields": {
+          "decision": {
+            "before": "scheduled",
+            "after": "defer"
+          }
+        }
+      }
+    ]
+  }
+}

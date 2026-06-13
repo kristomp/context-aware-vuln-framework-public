@@ -1,0 +1,25 @@
+{
+  "stage": "decision",
+  "dataset": "evaluation_main",
+  "generated_at_utc": "2026-05-19T10:11:14.491093+00:00",
+  "summary": {
+    "previous_record_count": 270,
+    "current_record_count": 276,
+    "added": 6,
+    "removed": 0,
+    "changed": 0,
+    "unchanged": 270
+  },
+  "changes": {
+    "added_record_keys": [
+      "SPDXRef-Package-010::CVE-2026-41284",
+      "SPDXRef-Package-010::CVE-2026-41293",
+      "SPDXRef-Package-010::CVE-2026-42498",
+      "SPDXRef-Package-010::CVE-2026-43512",
+      "SPDXRef-Package-010::CVE-2026-43513",
+      "SPDXRef-Package-030::CVE-2026-44431"
+    ],
+    "removed_record_keys": [],
+    "changed_records": []
+  }
+}

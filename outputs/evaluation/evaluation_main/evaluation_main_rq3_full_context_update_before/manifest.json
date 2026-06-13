@@ -1,0 +1,178 @@
+{
+  "generated_at_utc": "2026-05-22T10:12:58.333322+00:00",
+  "dataset": "evaluation_main",
+  "run_tag": "evaluation_main_rq3_full_context_update_before",
+  "metadata": {
+    "generated_at_utc": "2026-05-22T10:12:58.333322+00:00",
+    "dataset": "evaluation_main",
+    "modes": [
+      "full_context"
+    ],
+    "paths": {
+      "decisions_root": "outputs\\decisions",
+      "evaluation_root": "outputs\\evaluation"
+    },
+    "loader": {
+      "alignment": {
+        "dataset": "evaluation_main",
+        "modes": [
+          "full_context"
+        ],
+        "common_record_count": 276,
+        "union_record_count": 276,
+        "require_full_key_match": true,
+        "mode_record_counts": {
+          "full_context": 276
+        }
+      },
+      "mode_metadata": {
+        "full_context": {
+          "dataset": "evaluation_main",
+          "mode": "full_context",
+          "summary": {
+            "total_component_cve_records": 276,
+            "decision_counts": {
+              "defer": 30,
+              "immediate": 7,
+              "out_of_cycle": 18,
+              "scheduled": 221
+            },
+            "exploitation_state_counts": {
+              "confirmed": 6,
+              "high": 16,
+              "low": 241,
+              "medium": 13
+            }
+          },
+          "decision_policy": {
+            "type": "ssvc_inspired_deterministic_rules",
+            "rule_count": 17,
+            "outputs": [
+              "immediate",
+              "out_of_cycle",
+              "scheduled",
+              "defer"
+            ],
+            "unknown_handling": "conservative_fallback_in_decision_evaluation",
+            "combination_space_note": "5x5x4x4x4 = 1600 normalized input combinations"
+          },
+          "decision_rule_table": [
+            {
+              "rule_id": "R01",
+              "decision": "immediate",
+              "description": "Confirmed exploitation with high exposure and insufficient controls."
+            },
+            {
+              "rule_id": "R02",
+              "decision": "out_of_cycle",
+              "description": "Confirmed exploitation with insufficient controls or high criticality."
+            },
+            {
+              "rule_id": "R03",
+              "decision": "scheduled",
+              "description": "Confirmed exploitation but low reachability and strong controls."
+            },
+            {
+              "rule_id": "R04",
+              "decision": "immediate",
+              "description": "High exploitation, critical severity, high exposure, high criticality, insufficient controls."
+            },
+            {
+              "rule_id": "R05",
+              "decision": "out_of_cycle",
+              "description": "High exploitation with severe vulnerability and reachable/at-risk context."
+            },
+            {
+              "rule_id": "R06",
+              "decision": "out_of_cycle",
+              "description": "High exploitation default escalation for high severity or high criticality."
+            },
+            {
+              "rule_id": "R06B",
+              "decision": "scheduled",
+              "description": "High exploitation fallback when escalation conditions are not met."
+            },
+            {
+              "rule_id": "R07",
+              "decision": "out_of_cycle",
+              "description": "Medium exploitation with critical severity, high exposure, and insufficient controls."
+            },
+            {
+              "rule_id": "R08",
+              "decision": "scheduled",
+              "description": "Medium exploitation with high-impact context."
+            },
+            {
+              "rule_id": "R09",
+              "decision": "defer",
+              "description": "Medium exploitation but low exposure and strong controls."
+            },
+            {
+              "rule_id": "R10",
+              "decision": "scheduled",
+              "description": "Medium exploitation default action."
+            },
+            {
+              "rule_id": "R11",
+              "decision": "scheduled",
+              "description": "Low exploitation with high-impact conditions still present."
+            },
+            {
+              "rule_id": "R12",
+              "decision": "defer",
+              "description": "Low exploitation with mitigating context (low exposure or strong controls)."
+            },
+            {
+              "rule_id": "R13",
+              "decision": "scheduled",
+              "description": "Low exploitation default action."
+            },
+            {
+              "rule_id": "R14",
+              "decision": "scheduled",
+              "description": "Unknown exploitation with high-impact and at-risk context."
+            },
+            {
+              "rule_id": "R15",
+              "decision": "defer",
+              "description": "Unknown exploitation with strong mitigations."
+            },
+            {
+              "rule_id": "R16",
+              "decision": "scheduled",
+              "description": "Final default decision rule."
+            }
+          ],
+          "rule_usage": {
+            "rule_hit_counts": {
+              "R01": 3,
+              "R02": 3,
+              "R04": 4,
+              "R05": 8,
+              "R06": 4,
+              "R07": 3,
+              "R08": 10,
+              "R11": 99,
+              "R12": 30,
+              "R13": 112
+            },
+            "records_without_rule_id": 0,
+            "unique_rules_hit": 10
+          },
+          "generated_at_utc": "2026-05-22T10:12:48.651788+00:00",
+          "run": {
+            "mode": "full_context",
+            "dataset": "evaluation_main",
+            "config_path": "config\\settings.yaml",
+            "generated_at_utc": "2026-05-22T10:12:48.651788+00:00"
+          }
+        }
+      }
+    },
+    "require_full_key_match": true
+  },
+  "files": {
+    "mode_summaries": "outputs\\evaluation\\evaluation_main\\evaluation_main_rq3_full_context_update_before\\mode_summaries.json",
+    "pairwise_comparisons": "outputs\\evaluation\\evaluation_main\\evaluation_main_rq3_full_context_update_before\\pairwise_comparisons.json"
+  }
+}

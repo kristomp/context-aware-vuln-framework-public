@@ -1,0 +1,61 @@
+# Synthetic installation context snapshot for P4.4 PoC.
+# Scenario: segmentation hardening on some services, control degradation on one service.
+
+dataset: generated_test
+snapshot_version: v2
+id_strategy: component_id_primary_purl_fallback
+
+entries:
+  - component_id: SPDXRef-Package-log4j
+    purl: pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1
+    criticality: high
+    exposure: medium
+    controls: strong
+
+  - component_id: SPDXRef-Package-django
+    purl: pkg:pypi/django@2.2.0
+    criticality: high
+    exposure: medium
+    controls: strong
+
+  - component_id: SPDXRef-Package-requests
+    purl: pkg:pypi/requests@2.19.0
+    criticality: high
+    exposure: medium
+    controls: absent
+
+  - component_id: SPDXRef-Package-axios
+    purl: pkg:npm/axios@0.27.2
+    criticality: medium
+    exposure: medium
+    controls: strong
+
+  - component_id: SPDXRef-Package-express
+    purl: pkg:npm/express@4.16.0
+    criticality: medium
+    exposure: medium
+    controls: partial
+
+  - component_id: SPDXRef-Package-flask
+    purl: pkg:pypi/flask@2.2.0
+    criticality: medium
+    exposure: low
+    controls: strong
+
+  - component_id: SPDXRef-Package-lodash
+    purl: pkg:npm/lodash@4.17.19
+    criticality: medium
+    exposure: low
+    controls: strong
+
+  - component_id: SPDXRef-Package-jquery
+    purl: pkg:npm/jquery@3.4.0
+    criticality: low
+    exposure: low
+    controls: strong
+
+  - component_id: SPDXRef-Package-system.security.cryptography.xml
+    purl: pkg:nuget/system.security.cryptography.xml@8.0.2
+    criticality: medium
+    exposure: low
+    controls: strong

@@ -1,0 +1,85 @@
+# Main pipeline configuration.
+# Settings for reproducible PoC runs.
+
+pipeline:
+  mode: full_context
+  # Select the dataset key to run (must exist in paths.sboms + paths.grype,
+  # and in paths.context when using full_context mode).
+  dataset: evaluation_main
+  supported_modes:
+    - cvss_only
+    - full_no_context
+    - full_context
+
+paths:
+  sbom: data/sboms/generated_spdx_evaluation_main.json
+  grype_results: data/mappings/grype_generated_spdx_evaluation_main.json
+
+  sboms:
+    # Add your own dataset by introducing a new key, for example:
+    # my_dataset: data/sboms/my_dataset.spdx.json
+    edge_cases: data/sboms/generated_spdx_edge_cases.json
+    generated_test: data/sboms/generated_spdx_with_vuln.json
+    evaluation_main: data/sboms/generated_spdx_evaluation_main.json
+
+
+  grype:
+    # Use the same dataset key names as in paths.sboms.
+    # Example:
+    # my_dataset: data/mappings/grype_my_dataset.json
+    edge_cases: data/mappings/grype_generated_spdx_edge_cases.json
+    generated_test: data/mappings/grype_generated_spdx_vuln.json
+    evaluation_main: data/mappings/grype_generated_spdx_evaluation_main.json
+
+
+  kev:
+    cache: data/enrichment/KEV/kev_raw.json
+
+  context:
+    # Context is only required for full_context mode.
+    # Keep dataset key naming aligned with sboms/grype when possible.
+    # Example:
+    # my_dataset: data/context/my_dataset_context.yaml
+    generated_test: data/context/generated_test_context_v2.yaml
+    generated_test_V1: data/context/generated_test_context_v1.yaml
+    generated_test_v2: data/context/generated_test_context_v2.yaml
+    generated_test_v3: data/context/generated_test_context_v3.yaml
+    evaluation_main: data/context/evaluation_main_context_v1.yaml
+    evaluation_main_v1: data/context/evaluation_main_context_v1.yaml
+    evaluation_main_v2: data/context/evaluation_main_context_v2.yaml
+    evaluation_main_v3: data/context/evaluation_main_context_v3.yaml
+    evaluation_main_error: data/context/evaluation_main_context_error.yaml
+
+
+  outputs:
+    base: outputs
+    enrichment: outputs/enrichment
+    context: outputs/context
+    decisions: outputs/decisions
+    vex: outputs/vex
+    evaluation: outputs/evaluation
+    reclassification: outputs/reclassification
+    logs: outputs/logs
+
+thresholds:
+  epss:
+    low_upper: 0.1
+    high_lower: 0.5
+
+defaults:
+  context:
+    criticality: unknown
+    exposure: unknown
+    controls: unknown
+
+evaluation:
+  enabled: true
+  default_modes:
+    - cvss_only
+    - full_no_context
+    - full_context
+  strict_key_alignment: true
+  pairwise_mode_order:
+    - cvss_only
+    - full_no_context
+    - full_context

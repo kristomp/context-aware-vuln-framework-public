@@ -1,0 +1,45 @@
+{
+  "stage": "vex",
+  "dataset": "evaluation_main",
+  "generated_at_utc": "2026-05-26T09:52:19.977830+00:00",
+  "summary": {
+    "previous_record_count": 276,
+    "current_record_count": 276,
+    "added": 0,
+    "removed": 0,
+    "changed": 2,
+    "unchanged": 274
+  },
+  "changes": {
+    "added_record_keys": [],
+    "removed_record_keys": [],
+    "changed_records": [
+      {
+        "record_key": "SPDXRef-Package-005::CVE-2015-6420",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "under_investigation"
+          },
+          "rationale_length": {
+            "before": 7,
+            "after": 8
+          }
+        }
+      },
+      {
+        "record_key": "SPDXRef-Package-005::CVE-2015-7501",
+        "fields": {
+          "vex_status": {
+            "before": "affected",
+            "after": "under_investigation"
+          },
+          "rationale_length": {
+            "before": 7,
+            "after": 8
+          }
+        }
+      }
+    ]
+  }
+}

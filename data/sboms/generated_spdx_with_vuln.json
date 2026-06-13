@@ -1,0 +1,185 @@
+{
+"SPDXID": "SPDXRef-DOCUMENT",
+"spdxVersion": "SPDX-2.3",
+"creationInfo": {
+"created": "2026-05-04T16:10:00Z",
+"creators": ["Tool: synthetic-generator"]
+},
+"name": "grype-test-sbom",
+"dataLicense": "CC0-1.0",
+"documentNamespace": "https://example.com/sbom/grype-test",
+"packages": [
+{
+"SPDXID": "SPDXRef-Package-openssl",
+"name": "openssl",
+"versionInfo": "1.1.1",
+"externalRefs": [
+{
+"referenceType": "purl",
+"referenceCategory": "PACKAGE-MANAGER",
+"referenceLocator": "pkg:deb/debian/openssl@1.1.1"
+}
+]
+},
+{
+"SPDXID": "SPDXRef-Package-log4j",
+"name": "log4j",
+"versionInfo": "2.14.1",
+"externalRefs": [
+{
+"referenceType": "purl",
+"referenceCategory": "PACKAGE-MANAGER",
+"referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1"
+}
+]
+},
+{
+"SPDXID": "SPDXRef-Package-lodash",
+"name": "lodash",
+"versionInfo": "4.17.19",
+"externalRefs": [
+{
+"referenceType": "purl",
+"referenceCategory": "PACKAGE-MANAGER",
+"referenceLocator": "pkg:npm/lodash@4.17.19"
+}
+]
+},
+{
+"SPDXID": "SPDXRef-Package-express",
+"name": "express",
+"versionInfo": "4.16.0",
+"externalRefs": [
+{
+"referenceType": "purl",
+"referenceCategory": "PACKAGE-MANAGER",
+"referenceLocator": "pkg:npm/express@4.16.0"
+}
+]
+},
+{
+"SPDXID": "SPDXRef-Package-requests",
+"name": "requests",
+"versionInfo": "2.19.0",
+"externalRefs": [
+{
+"referenceType": "purl",
+"referenceCategory": "PACKAGE-MANAGER",
+"referenceLocator": "pkg:pypi/requests@2.19.0"
+}
+]
+},
+{
+"SPDXID": "SPDXRef-Package-django",
+"name": "django",
+"versionInfo": "2.2.0",
+"externalRefs": [
+{
+"referenceType": "purl",
+"referenceCategory": "PACKAGE-MANAGER",
+"referenceLocator": "pkg:pypi/django@2.2.0"
+}
+]
+},
+{
+"SPDXID": "SPDXRef-Package-jquery",
+"name": "jquery",
+"versionInfo": "3.4.0",
+"externalRefs": [
+{
+"referenceType": "purl",
+"referenceCategory": "PACKAGE-MANAGER",
+"referenceLocator": "pkg:npm/jquery@3.4.0"
+}
+]
+},
+{
+"SPDXID": "SPDXRef-Package-bootstrap",
+"name": "bootstrap",
+"versionInfo": "4.3.1",
+"externalRefs": [
+{
+"referenceType": "purl",
+"referenceCategory": "PACKAGE-MANAGER",
+"referenceLocator": "pkg:npm/bootstrap@4.3.1"
+}
+]
+},
+{
+"SPDXID": "SPDXRef-Package-system.text.json",
+"name": "system.text.json",
+"versionInfo": "4.7.0",
+"externalRefs": [
+{
+"referenceType": "purl",
+"referenceCategory": "PACKAGE-MANAGER",
+"referenceLocator": "pkg:nuget/system.text.json@4.7.0"
+}
+]
+},
+{
+"SPDXID": "SPDXRef-Package-system.security.cryptography.xml",
+"name": "system.security.cryptography.xml",
+"versionInfo": "8.0.2",
+"externalRefs": [
+{
+"referenceType": "purl",
+"referenceCategory": "PACKAGE-MANAGER",
+"referenceLocator": "pkg:nuget/system.security.cryptography.xml@8.0.2"
+}
+]
+},
+
+
+{
+  "SPDXID": "SPDXRef-Package-react",
+  "name": "react",
+  "versionInfo": "18.2.0",
+  "externalRefs": [
+    {
+      "referenceType": "purl",
+      "referenceCategory": "PACKAGE-MANAGER",
+      "referenceLocator": "pkg:npm/react@18.2.0"
+    }
+  ]
+},
+{
+  "SPDXID": "SPDXRef-Package-axios",
+  "name": "axios",
+  "versionInfo": "0.27.2",
+  "externalRefs": [
+    {
+      "referenceType": "purl",
+      "referenceCategory": "PACKAGE-MANAGER",
+      "referenceLocator": "pkg:npm/axios@0.27.2"
+    }
+  ]
+},
+{
+  "SPDXID": "SPDXRef-Package-flask",
+  "name": "flask",
+  "versionInfo": "2.2.0",
+  "externalRefs": [
+    {
+      "referenceType": "purl",
+      "referenceCategory": "PACKAGE-MANAGER",
+      "referenceLocator": "pkg:pypi/flask@2.2.0"
+    }
+  ]
+},
+{
+  "SPDXID": "SPDXRef-Package-numpy",
+  "name": "numpy",
+  "versionInfo": "1.24.0",
+  "externalRefs": [
+    {
+      "referenceType": "purl",
+      "referenceCategory": "PACKAGE-MANAGER",
+      "referenceLocator": "pkg:pypi/numpy@1.24.0"
+    }
+  ]
+}
+
+
+]
+}

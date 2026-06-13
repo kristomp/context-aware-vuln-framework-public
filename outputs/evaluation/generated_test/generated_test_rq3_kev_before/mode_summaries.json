@@ -1,0 +1,14 @@
+{
+  "full_context": {
+    "record_count": 75,
+    "decision_counts": {
+      "defer": 59,
+      "out_of_cycle": 5,
+      "scheduled": 11
+    },
+    "binary_counts": {
+      "positive": 16,
+      "negative": 59
+    }
+  }
+}

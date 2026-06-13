@@ -1,0 +1,107 @@
+
+
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.2",
+  "name": "Synthetic SPDX Edge Case Test",
+  "dataLicense": "CC0-1.0",
+  "creationInfo": {
+    "created": "2026-05-02T00:00:00Z",
+    "creators": ["Tool: Synthetic test fixture"]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-valid-openssl-3.0.18",
+      "name": "openssl",
+      "versionInfo": "3.0.18",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian:bookworm/openssl@3.0.18"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-missing-version",
+      "name": "missing-version-package",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/missing-version-package"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-missing-purl",
+      "name": "missing-purl-package",
+      "versionInfo": "1.0.0",
+      "externalRefs": []
+    },
+    {
+      "SPDXID": "SPDXRef-Package-noassertion",
+      "name": "NOASSERTION",
+      "versionInfo": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "NOASSERTION"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-duplicate",
+      "name": "duplicate-package",
+      "versionInfo": "1.0.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/duplicate-package@1.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-duplicate",
+      "name": "duplicate-package",
+      "versionInfo": "1.0.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/duplicate-package@1.0.0"
+        }
+      ]
+    },
+    {
+      "name": "missing-spdxid-package",
+      "versionInfo": "2.0.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/missing-spdxid-package@2.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-multiple-purls",
+      "name": "multiple-purls-package",
+      "versionInfo": "1.2.3",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/multiple-purls-package@1.2.3"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/multiple-purls-package@1.2.3"
+        }
+      ]
+    }
+  ]
+}

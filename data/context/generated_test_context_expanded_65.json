@@ -1,0 +1,592 @@
+﻿{
+    "dataset":  "generated_test",
+    "snapshot_version":  "v1",
+    "count":  65,
+    "records":  [
+                    {
+                        "record_key":  "SPDXRef-Package-log4j::CVE-2021-44228",
+                        "component_id":  "SPDXRef-Package-log4j",
+                        "purl":  "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+                        "cve":  "CVE-2021-44228",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-log4j::CVE-2021-45046",
+                        "component_id":  "SPDXRef-Package-log4j",
+                        "purl":  "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+                        "cve":  "CVE-2021-45046",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2020-9402",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2020-9402",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-jquery::CVE-2020-11023",
+                        "component_id":  "SPDXRef-Package-jquery",
+                        "purl":  "pkg:npm/jquery@3.4.0",
+                        "cve":  "CVE-2020-11023",
+                        "criticality":  "low",
+                        "exposure":  "medium",
+                        "controls":  "strong"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-log4j::CVE-2021-45105",
+                        "component_id":  "SPDXRef-Package-log4j",
+                        "purl":  "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+                        "cve":  "CVE-2021-45105",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-log4j::CVE-2021-44832",
+                        "component_id":  "SPDXRef-Package-log4j",
+                        "purl":  "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+                        "cve":  "CVE-2021-44832",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2021-3281",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2021-3281",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2019-14234",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2019-14234",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2019-19844",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2019-19844",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2020-7471",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2020-7471",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2020-13254",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2020-13254",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2021-31542",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2021-31542",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-jquery::CVE-2020-11022",
+                        "component_id":  "SPDXRef-Package-jquery",
+                        "purl":  "pkg:npm/jquery@3.4.0",
+                        "cve":  "CVE-2020-11022",
+                        "criticality":  "low",
+                        "exposure":  "medium",
+                        "controls":  "strong"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2019-14233",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2019-14233",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2019-14235",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2019-14235",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-requests::CVE-2023-32681",
+                        "component_id":  "SPDXRef-Package-requests",
+                        "purl":  "pkg:pypi/requests@2.19.0",
+                        "cve":  "CVE-2023-32681",
+                        "criticality":  "high",
+                        "exposure":  "medium",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-lodash::CVE-2021-23337",
+                        "component_id":  "SPDXRef-Package-lodash",
+                        "purl":  "pkg:npm/lodash@4.17.19",
+                        "cve":  "CVE-2021-23337",
+                        "criticality":  "medium",
+                        "exposure":  "medium",
+                        "controls":  "strong"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2022-23833",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2022-23833",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2020-24583",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2020-24583",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2019-14232",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2019-14232",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2019-12781",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2019-12781",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2020-24584",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2020-24584",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2022-28346",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2022-28346",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2019-11358",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2019-11358",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2021-32052",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2021-32052",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2021-28658",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2021-28658",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2019-12308",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2019-12308",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2022-36359",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2022-36359",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2022-28347",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2022-28347",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-system.security.cryptography.xml::CVE-2026-33116",
+                        "component_id":  "SPDXRef-Package-system.security.cryptography.xml",
+                        "purl":  "pkg:nuget/system.security.cryptography.xml@8.0.2",
+                        "cve":  "CVE-2026-33116",
+                        "criticality":  "high",
+                        "exposure":  "low",
+                        "controls":  "strong"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2022-22818",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2022-22818",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2020-13596",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2020-13596",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-system.security.cryptography.xml::CVE-2026-26171",
+                        "component_id":  "SPDXRef-Package-system.security.cryptography.xml",
+                        "purl":  "pkg:nuget/system.security.cryptography.xml@8.0.2",
+                        "cve":  "CVE-2026-26171",
+                        "criticality":  "high",
+                        "exposure":  "low",
+                        "controls":  "strong"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2021-45115",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2021-45115",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2021-45116",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2021-45116",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2019-19118",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2019-19118",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2025-64459",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2025-64459",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2025-48432",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2025-48432",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2021-33203",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2021-33203",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-axios::CVE-2025-27152",
+                        "component_id":  "SPDXRef-Package-axios",
+                        "purl":  "pkg:npm/axios@0.27.2",
+                        "cve":  "CVE-2025-27152",
+                        "criticality":  "medium",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2021-45452",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2021-45452",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-flask::CVE-2023-30861",
+                        "component_id":  "SPDXRef-Package-flask",
+                        "purl":  "pkg:pypi/flask@2.2.0",
+                        "cve":  "CVE-2023-30861",
+                        "criticality":  "medium",
+                        "exposure":  "medium",
+                        "controls":  "strong"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-requests::CVE-2018-18074",
+                        "component_id":  "SPDXRef-Package-requests",
+                        "purl":  "pkg:pypi/requests@2.19.0",
+                        "cve":  "CVE-2018-18074",
+                        "criticality":  "high",
+                        "exposure":  "medium",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-lodash::CVE-2020-28500",
+                        "component_id":  "SPDXRef-Package-lodash",
+                        "purl":  "pkg:npm/lodash@4.17.19",
+                        "cve":  "CVE-2020-28500",
+                        "criticality":  "medium",
+                        "exposure":  "medium",
+                        "controls":  "strong"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2024-45231",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2024-45231",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-requests::CVE-2024-47081",
+                        "component_id":  "SPDXRef-Package-requests",
+                        "purl":  "pkg:pypi/requests@2.19.0",
+                        "cve":  "CVE-2024-47081",
+                        "criticality":  "high",
+                        "exposure":  "medium",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-log4j::CVE-2026-34480",
+                        "component_id":  "SPDXRef-Package-log4j",
+                        "purl":  "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+                        "cve":  "CVE-2026-34480",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-express::CVE-2024-29041",
+                        "component_id":  "SPDXRef-Package-express",
+                        "purl":  "pkg:npm/express@4.16.0",
+                        "cve":  "CVE-2024-29041",
+                        "criticality":  "medium",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-axios::CVE-2023-45857",
+                        "component_id":  "SPDXRef-Package-axios",
+                        "purl":  "pkg:npm/axios@0.27.2",
+                        "cve":  "CVE-2023-45857",
+                        "criticality":  "medium",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-log4j::CVE-2026-34477",
+                        "component_id":  "SPDXRef-Package-log4j",
+                        "purl":  "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+                        "cve":  "CVE-2026-34477",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2021-44420",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2021-44420",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-express::CVE-2024-43796",
+                        "component_id":  "SPDXRef-Package-express",
+                        "purl":  "pkg:npm/express@4.16.0",
+                        "cve":  "CVE-2024-43796",
+                        "criticality":  "medium",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-axios::CVE-2026-25639",
+                        "component_id":  "SPDXRef-Package-axios",
+                        "purl":  "pkg:npm/axios@0.27.2",
+                        "cve":  "CVE-2026-25639",
+                        "criticality":  "medium",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-lodash::CVE-2026-4800",
+                        "component_id":  "SPDXRef-Package-lodash",
+                        "purl":  "pkg:npm/lodash@4.17.19",
+                        "cve":  "CVE-2026-4800",
+                        "criticality":  "medium",
+                        "exposure":  "medium",
+                        "controls":  "strong"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2021-33571",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2021-33571",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-requests::CVE-2024-35195",
+                        "component_id":  "SPDXRef-Package-requests",
+                        "purl":  "pkg:pypi/requests@2.19.0",
+                        "cve":  "CVE-2024-35195",
+                        "criticality":  "high",
+                        "exposure":  "medium",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-axios::CVE-2025-62718",
+                        "component_id":  "SPDXRef-Package-axios",
+                        "purl":  "pkg:npm/axios@0.27.2",
+                        "cve":  "CVE-2025-62718",
+                        "criticality":  "medium",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2025-64458",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2025-64458",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-lodash::CVE-2025-13465",
+                        "component_id":  "SPDXRef-Package-lodash",
+                        "purl":  "pkg:npm/lodash@4.17.19",
+                        "cve":  "CVE-2025-13465",
+                        "criticality":  "medium",
+                        "exposure":  "medium",
+                        "controls":  "strong"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-django::CVE-2025-57833",
+                        "component_id":  "SPDXRef-Package-django",
+                        "purl":  "pkg:pypi/django@2.2.0",
+                        "cve":  "CVE-2025-57833",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-log4j::CVE-2025-68161",
+                        "component_id":  "SPDXRef-Package-log4j",
+                        "purl":  "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+                        "cve":  "CVE-2025-68161",
+                        "criticality":  "high",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-lodash::CVE-2026-2950",
+                        "component_id":  "SPDXRef-Package-lodash",
+                        "purl":  "pkg:npm/lodash@4.17.19",
+                        "cve":  "CVE-2026-2950",
+                        "criticality":  "medium",
+                        "exposure":  "medium",
+                        "controls":  "strong"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-axios::CVE-2026-40175",
+                        "component_id":  "SPDXRef-Package-axios",
+                        "purl":  "pkg:npm/axios@0.27.2",
+                        "cve":  "CVE-2026-40175",
+                        "criticality":  "medium",
+                        "exposure":  "high",
+                        "controls":  "partial"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-flask::CVE-2026-27205",
+                        "component_id":  "SPDXRef-Package-flask",
+                        "purl":  "pkg:pypi/flask@2.2.0",
+                        "cve":  "CVE-2026-27205",
+                        "criticality":  "medium",
+                        "exposure":  "medium",
+                        "controls":  "strong"
+                    },
+                    {
+                        "record_key":  "SPDXRef-Package-requests::CVE-2026-25645",
+                        "component_id":  "SPDXRef-Package-requests",
+                        "purl":  "pkg:pypi/requests@2.19.0",
+                        "cve":  "CVE-2026-25645",
+                        "criticality":  "high",
+                        "exposure":  "medium",
+                        "controls":  "partial"
+                    }
+                ]
+}

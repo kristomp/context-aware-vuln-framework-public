@@ -1,0 +1,38 @@
+{
+  "stage": "enrichment",
+  "dataset": "evaluation_main",
+  "generated_at_utc": "2026-05-22T13:20:24.809546+00:00",
+  "summary": {
+    "previous_record_count": 276,
+    "current_record_count": 276,
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "unchanged": 276,
+    "grype_refreshed": false
+  },
+  "run_context": {
+    "grype_execution_previous": {
+      "refreshed": false,
+      "trigger": "reuse_cache",
+      "grype_command": "grype",
+      "output_path": "data\\mappings\\grype_generated_spdx_evaluation_main.json",
+      "output_generated_at_utc": "2026-05-22T10:14:44.252829+00:00",
+      "output_size_bytes": 1260853
+    },
+    "grype_execution_current": {
+      "refreshed": false,
+      "trigger": "reuse_cache",
+      "grype_command": "grype",
+      "output_path": "data\\mappings\\grype_generated_spdx_evaluation_main.json",
+      "output_generated_at_utc": "2026-05-22T10:14:44.252829+00:00",
+      "output_size_bytes": 1260853
+    },
+    "grype_execution_changed": false
+  },
+  "changes": {
+    "added_record_keys": [],
+    "removed_record_keys": [],
+    "changed_records": []
+  }
+}

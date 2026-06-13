@@ -1,0 +1,112 @@
+{
+  "s2_no_context__vs__s3_ctx_v1": {
+    "left_mode": "s2_no_context",
+    "right_mode": "s3_ctx_v1",
+    "record_count": 276,
+    "changed_decision_count": 43,
+    "changed_binary_count": 30,
+    "decision_transition_counts": {
+      "out_of_cycle->immediate": 7,
+      "out_of_cycle->out_of_cycle": 12,
+      "scheduled->defer": 30,
+      "scheduled->out_of_cycle": 6,
+      "scheduled->scheduled": 221
+    },
+    "binary_transition_counts": {
+      "positive->negative": 30,
+      "positive->positive": 246
+    }
+  },
+  "s2_no_context__vs__s4_ctx_v2": {
+    "left_mode": "s2_no_context",
+    "right_mode": "s4_ctx_v2",
+    "record_count": 276,
+    "changed_decision_count": 245,
+    "changed_binary_count": 241,
+    "decision_transition_counts": {
+      "out_of_cycle->out_of_cycle": 18,
+      "out_of_cycle->scheduled": 1,
+      "scheduled->defer": 241,
+      "scheduled->out_of_cycle": 3,
+      "scheduled->scheduled": 13
+    },
+    "binary_transition_counts": {
+      "positive->negative": 241,
+      "positive->positive": 35
+    }
+  },
+  "s2_no_context__vs__s5_ctx_v3": {
+    "left_mode": "s2_no_context",
+    "right_mode": "s5_ctx_v3",
+    "record_count": 276,
+    "changed_decision_count": 22,
+    "changed_binary_count": 0,
+    "decision_transition_counts": {
+      "out_of_cycle->immediate": 12,
+      "out_of_cycle->out_of_cycle": 7,
+      "scheduled->out_of_cycle": 10,
+      "scheduled->scheduled": 247
+    },
+    "binary_transition_counts": {
+      "positive->positive": 276
+    }
+  },
+  "s3_ctx_v1__vs__s4_ctx_v2": {
+    "left_mode": "s3_ctx_v1",
+    "right_mode": "s4_ctx_v2",
+    "record_count": 276,
+    "changed_decision_count": 222,
+    "changed_binary_count": 211,
+    "decision_transition_counts": {
+      "defer->defer": 30,
+      "immediate->out_of_cycle": 7,
+      "out_of_cycle->out_of_cycle": 14,
+      "out_of_cycle->scheduled": 4,
+      "scheduled->defer": 211,
+      "scheduled->scheduled": 10
+    },
+    "binary_transition_counts": {
+      "negative->negative": 30,
+      "positive->negative": 211,
+      "positive->positive": 35
+    }
+  },
+  "s3_ctx_v1__vs__s5_ctx_v3": {
+    "left_mode": "s3_ctx_v1",
+    "right_mode": "s5_ctx_v3",
+    "record_count": 276,
+    "changed_decision_count": 39,
+    "changed_binary_count": 30,
+    "decision_transition_counts": {
+      "defer->scheduled": 30,
+      "immediate->immediate": 7,
+      "out_of_cycle->immediate": 5,
+      "out_of_cycle->out_of_cycle": 13,
+      "scheduled->out_of_cycle": 4,
+      "scheduled->scheduled": 217
+    },
+    "binary_transition_counts": {
+      "negative->positive": 30,
+      "positive->positive": 246
+    }
+  },
+  "s4_ctx_v2__vs__s5_ctx_v3": {
+    "left_mode": "s4_ctx_v2",
+    "right_mode": "s5_ctx_v3",
+    "record_count": 276,
+    "changed_decision_count": 260,
+    "changed_binary_count": 241,
+    "decision_transition_counts": {
+      "defer->scheduled": 241,
+      "out_of_cycle->immediate": 11,
+      "out_of_cycle->out_of_cycle": 10,
+      "scheduled->immediate": 1,
+      "scheduled->out_of_cycle": 7,
+      "scheduled->scheduled": 6
+    },
+    "binary_transition_counts": {
+      "negative->positive": 241,
+      "positive->positive": 35
+    }
+  }
+}

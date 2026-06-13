@@ -1,0 +1,32 @@
+{
+  "stage": "context",
+  "dataset": "evaluation_main",
+  "generated_at_utc": "2026-05-22T11:03:25.424052+00:00",
+  "summary": {
+    "previous_record_count": 276,
+    "current_record_count": 276,
+    "added": 0,
+    "removed": 0,
+    "changed": 1,
+    "unchanged": 275
+  },
+  "changes": {
+    "added_record_keys": [],
+    "removed_record_keys": [],
+    "changed_records": [
+      {
+        "record_key": "SPDXRef-Package-002::CVE-2021-44228",
+        "fields": {
+          "exposure": {
+            "before": "unknown",
+            "after": "medium"
+          },
+          "controls": {
+            "before": "unknown",
+            "after": "partial"
+          }
+        }
+      }
+    ]
+  }
+}

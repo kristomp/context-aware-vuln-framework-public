@@ -1,0 +1,543 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2026-05-19T08:30:00Z",
+    "creators": [
+      "Tool: evaluation-dataset-generator"
+    ]
+  },
+  "name": "evaluation-main-sbom",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://example.com/sbom/evaluation-main",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-001",
+      "name": "openssl",
+      "versionInfo": "1.1.1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:deb/debian/openssl@1.1.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-002",
+      "name": "log4j-core",
+      "versionInfo": "2.14.1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-003",
+      "name": "jackson-databind",
+      "versionInfo": "2.9.9",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.9"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-004",
+      "name": "snakeyaml",
+      "versionInfo": "1.26",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.yaml/snakeyaml@1.26"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-005",
+      "name": "commons-collections",
+      "versionInfo": "3.2.1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/commons-collections/commons-collections@3.2.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-006",
+      "name": "struts2-core",
+      "versionInfo": "2.5.26",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.apache.struts/struts2-core@2.5.26"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-007",
+      "name": "spring-core",
+      "versionInfo": "5.2.0.RELEASE",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.springframework/spring-core@5.2.0.RELEASE"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-008",
+      "name": "logback-core",
+      "versionInfo": "1.2.3",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/ch.qos.logback/logback-core@1.2.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-009",
+      "name": "guava",
+      "versionInfo": "24.1.1-jre",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.google.guava/guava@24.1.1-jre"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-010",
+      "name": "tomcat-catalina",
+      "versionInfo": "9.0.0.M1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.apache.tomcat/tomcat-catalina@9.0.0.M1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-011",
+      "name": "lodash",
+      "versionInfo": "4.17.19",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/lodash@4.17.19"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-012",
+      "name": "express",
+      "versionInfo": "4.16.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/express@4.16.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-013",
+      "name": "jquery",
+      "versionInfo": "3.4.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/jquery@3.4.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-014",
+      "name": "bootstrap",
+      "versionInfo": "4.3.1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/bootstrap@4.3.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-015",
+      "name": "axios",
+      "versionInfo": "0.27.2",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/axios@0.27.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-016",
+      "name": "minimist",
+      "versionInfo": "0.2.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/minimist@0.2.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-017",
+      "name": "yargs-parser",
+      "versionInfo": "13.1.2",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/yargs-parser@13.1.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-018",
+      "name": "serialize-javascript",
+      "versionInfo": "2.1.1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/serialize-javascript@2.1.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-019",
+      "name": "handlebars",
+      "versionInfo": "4.1.2",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/handlebars@4.1.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-020",
+      "name": "node-forge",
+      "versionInfo": "0.10.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/node-forge@0.10.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-021",
+      "name": "ws",
+      "versionInfo": "7.4.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/ws@7.4.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-022",
+      "name": "body-parser",
+      "versionInfo": "1.19.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/body-parser@1.19.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-023",
+      "name": "cookie",
+      "versionInfo": "0.4.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/cookie@0.4.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-024",
+      "name": "path-parse",
+      "versionInfo": "1.0.6",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/path-parse@1.0.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-025",
+      "name": "ansi-regex",
+      "versionInfo": "5.0.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/ansi-regex@5.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-026",
+      "name": "tar",
+      "versionInfo": "4.4.1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/tar@4.4.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-027",
+      "name": "moment",
+      "versionInfo": "2.19.3",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/moment@2.19.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-028",
+      "name": "kind-of",
+      "versionInfo": "6.0.2",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/kind-of@6.0.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-029",
+      "name": "requests",
+      "versionInfo": "2.19.1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/requests@2.19.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-030",
+      "name": "urllib3",
+      "versionInfo": "1.24.1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/urllib3@1.24.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-031",
+      "name": "django",
+      "versionInfo": "2.2.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/django@2.2.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-032",
+      "name": "flask",
+      "versionInfo": "1.0.2",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/flask@1.0.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-033",
+      "name": "jinja2",
+      "versionInfo": "2.10",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/jinja2@2.10"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-034",
+      "name": "pillow",
+      "versionInfo": "8.2.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/pillow@8.2.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-035",
+      "name": "pyyaml",
+      "versionInfo": "5.3.1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/pyyaml@5.3.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-036",
+      "name": "cryptography",
+      "versionInfo": "3.3.1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/cryptography@3.3.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-037",
+      "name": "lxml",
+      "versionInfo": "4.6.2",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/lxml@4.6.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-038",
+      "name": "markupsafe",
+      "versionInfo": "1.1.1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/markupsafe@1.1.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-039",
+      "name": "setuptools",
+      "versionInfo": "58.0.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/setuptools@58.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-040",
+      "name": "system.text.json",
+      "versionInfo": "4.7.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:nuget/system.text.json@4.7.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-041",
+      "name": "newtonsoft.json",
+      "versionInfo": "12.0.1",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:nuget/newtonsoft.json@12.0.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-042",
+      "name": "sharpziplib",
+      "versionInfo": "1.2.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:nuget/sharpziplib@1.2.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-043",
+      "name": "nlog",
+      "versionInfo": "4.7.0",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:nuget/nlog@4.7.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-044",
+      "name": "system.security.cryptography.xml",
+      "versionInfo": "8.0.2",
+      "externalRefs": [
+        {
+          "referenceType": "purl",
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:nuget/system.security.cryptography.xml@8.0.2"
+        }
+      ]
+    }
+  ]
+}

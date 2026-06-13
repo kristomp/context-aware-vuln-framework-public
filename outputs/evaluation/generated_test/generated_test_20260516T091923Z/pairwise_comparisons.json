@@ -1,0 +1,64 @@
+{
+  "cvss_only__vs__full_context": {
+    "left_mode": "cvss_only",
+    "right_mode": "full_context",
+    "record_count": 75,
+    "changed_decision_count": 65,
+    "changed_binary_count": 58,
+    "decision_transition_counts": {
+      "defer->defer": 1,
+      "immediate->defer": 7,
+      "immediate->out_of_cycle": 2,
+      "immediate->scheduled": 2,
+      "out_of_cycle->defer": 24,
+      "out_of_cycle->out_of_cycle": 1,
+      "out_of_cycle->scheduled": 1,
+      "scheduled->defer": 27,
+      "scheduled->out_of_cycle": 2,
+      "scheduled->scheduled": 8
+    },
+    "binary_transition_counts": {
+      "negative->negative": 1,
+      "positive->negative": 58,
+      "positive->positive": 16
+    }
+  },
+  "cvss_only__vs__full_no_context": {
+    "left_mode": "cvss_only",
+    "right_mode": "full_no_context",
+    "record_count": 75,
+    "changed_decision_count": 38,
+    "changed_binary_count": 1,
+    "decision_transition_counts": {
+      "defer->scheduled": 1,
+      "immediate->out_of_cycle": 2,
+      "immediate->scheduled": 9,
+      "out_of_cycle->out_of_cycle": 1,
+      "out_of_cycle->scheduled": 25,
+      "scheduled->out_of_cycle": 1,
+      "scheduled->scheduled": 36
+    },
+    "binary_transition_counts": {
+      "negative->positive": 1,
+      "positive->positive": 74
+    }
+  },
+  "full_context__vs__full_no_context": {
+    "left_mode": "full_context",
+    "right_mode": "full_no_context",
+    "record_count": 75,
+    "changed_decision_count": 62,
+    "changed_binary_count": 59,
+    "decision_transition_counts": {
+      "defer->scheduled": 59,
+      "out_of_cycle->out_of_cycle": 3,
+      "out_of_cycle->scheduled": 2,
+      "scheduled->out_of_cycle": 1,
+      "scheduled->scheduled": 10
+    },
+    "binary_transition_counts": {
+      "negative->positive": 59,
+      "positive->positive": 16
+    }
+  }
+}
